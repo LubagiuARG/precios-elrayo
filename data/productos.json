@@ -1,5 +1,5 @@
 {
- "fecha": "28/11/2026",
+ "fecha": "1/12/2026",
  "productos": [
   {
    "c": 176,
@@ -137,6 +137,15 @@
    "q": false
   },
   {
+   "c": 96,
+   "d": "BONDIOLA BIERZO X KG",
+   "p": 21317.02,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 99,
    "d": "PALETA DE CERDO ORFEBRE",
    "p": 4392.75,
@@ -149,6 +158,15 @@
    "c": 103,
    "d": "BARRA DAMBO PUNTA DE AGUA",
    "p": 11063.25,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 104,
+   "d": "SALCHICHON PRIMAVERA BIERZO",
+   "p": 4747.59,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -274,7 +292,7 @@
   {
    "c": 160,
    "d": "QUESO RALLADO \"LA QUESERA\" X 20 SOBRES DE 40GRS",
-   "p": 12100.0,
+   "p": 12342.0,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -589,6 +607,15 @@
   {
    "c": 372,
    "d": "GALLE PITUSAS FRUTILLA X160G",
+   "p": 849.74,
+   "b": 30,
+   "cat": "Galletitas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 373,
+   "d": "GALLE PITUSAS CHOCOLATE X160G",
    "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
@@ -938,6 +965,15 @@
    "q": false
   },
   {
+   "c": 262,
+   "d": "BAGGIO MULTIFRUTA X 1L",
+   "p": 1650.0,
+   "b": 8,
+   "cat": "Jugos / aguas saborizadas",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 265,
    "d": "BAGGIO MANZANA X1L",
    "p": 1622.5,
@@ -1057,7 +1093,7 @@
   {
    "c": 977,
    "d": "AGUA MANAOS BIDON X6LT",
-   "p": 1984.4,
+   "p": 1897.5,
    "b": null,
    "cat": "Jugos / aguas saborizadas",
    "s": true,
@@ -1253,15 +1289,6 @@
    "q": false
   },
   {
-   "c": 912,
-   "d": "PAPEL HIGIENICO ELEGANTE 4X30MT",
-   "p": 1195.01,
-   "b": 12,
-   "cat": "Papeles higiénicos / cocina",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 913,
    "d": "PAPEL HIGIENCO ELEGANTE 4X80MT",
    "p": 3032.69,
@@ -1338,6 +1365,15 @@
    "d": "SIDRA DEL VALLE X 720CC",
    "p": 2495.9,
    "b": 6,
+   "cat": "Sidras",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1295,
+   "d": "SIDRA FIESTITA MANZANA X6",
+   "p": 18285.0,
+   "b": null,
    "cat": "Sidras",
    "s": true,
    "q": false
@@ -1635,15 +1671,6 @@
    "d": "PLATO VOLADOR UVA 750CC",
    "p": 8100.0,
    "b": 3,
-   "cat": "Aperitivos / bebidas con alcohol",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 993,
-   "d": "PLATO VOLADOR CARAMELO 750CC",
-   "p": 8100.0,
-   "b": 6,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
    "q": false
@@ -1991,15 +2018,6 @@
    "q": false
   },
   {
-   "c": 77,
-   "d": "JUGO TANG LIMONADA DULCE",
-   "p": 6900.0,
-   "b": null,
-   "cat": "Jugos en sobres",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 78,
    "d": "JUGO TANG PERA",
    "p": 6900.0,
@@ -2011,15 +2029,6 @@
   {
    "c": 79,
    "d": "JUGO TANG NARANJA-BANANA",
-   "p": 6900.0,
-   "b": null,
-   "cat": "Jugos en sobres",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 80,
-   "d": "JUGO TANG MULTIFRUTA",
    "p": 6900.0,
    "b": null,
    "cat": "Jugos en sobres",
@@ -2135,15 +2144,6 @@
    "q": false
   },
   {
-   "c": 838,
-   "d": "JUGO TANG NARANJA DULCE",
-   "p": 6900.0,
-   "b": null,
-   "cat": "Jugos en sobres",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 842,
    "d": "JUGO TANG FRUTILLA",
    "p": 6900.0,
@@ -2171,27 +2171,9 @@
    "q": false
   },
   {
-   "c": 1281,
-   "d": "JUGO TANG GALACTICO",
-   "p": 6900.0,
-   "b": null,
-   "cat": "Jugos en sobres",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 11,
    "d": "FLAN CREMIGAL X120G",
    "p": 573.16,
-   "b": 40,
-   "cat": "Cremigal",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 619,
-   "d": "POSTRE CREMIGAL CHOCOLATE",
-   "p": 590.0,
    "b": 40,
    "cat": "Cremigal",
    "s": true,
@@ -2216,18 +2198,9 @@
    "q": false
   },
   {
-   "c": 483,
-   "d": "MANAOS COLA 2.25 X6",
-   "p": 8500.0,
-   "b": null,
-   "cat": "Manaos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 806,
    "d": "MANAOS NARANJA X2.25 X6",
-   "p": 8500.0,
+   "p": 8350.0,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2236,7 +2209,7 @@
   {
    "c": 807,
    "d": "MANAOS POMELO BLANCO X2.25 X6",
-   "p": 8500.0,
+   "p": 8350.0,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2245,7 +2218,7 @@
   {
    "c": 816,
    "d": "MANAOS LIMA LIMON 2.25 X6",
-   "p": 8500.0,
+   "p": 8350.0,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2263,7 +2236,7 @@
   {
    "c": 861,
    "d": "MANAOS MANZANA 2.25 X6",
-   "p": 8500.0,
+   "p": 8350.0,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2272,7 +2245,7 @@
   {
    "c": 892,
    "d": "MANAOS POMELO ROSADO X2.25 X6",
-   "p": 8500.0,
+   "p": 8350.0,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2324,10 +2297,28 @@
    "q": false
   },
   {
+   "c": 184,
+   "d": "HARINA BURZACO 000 X1KG",
+   "p": 710.0,
+   "b": 10,
+   "cat": "Harinas",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 289,
    "d": "REBOZADOR MAROLIO X500GR",
    "p": 715.1,
    "b": 12,
+   "cat": "Harinas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 477,
+   "d": "HARINA BURZACO 0000 1KG",
+   "p": 836.52,
+   "b": 10,
    "cat": "Harinas",
    "s": true,
    "q": false
@@ -3044,15 +3035,6 @@
    "q": false
   },
   {
-   "c": 1174,
-   "d": "SAL FINA DOS ANCLAS PAQ X500",
-   "p": 1057.89,
-   "b": 12,
-   "cat": "Condimentos / saborizantes",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1176,
    "d": "SAL PARRILLERA CELUSAL 1KG",
    "p": 2278.8,
@@ -3458,15 +3440,6 @@
    "q": false
   },
   {
-   "c": 223,
-   "d": "MAYONESA NATURA X 125GRS CAJA X20",
-   "p": 12399.99,
-   "b": null,
-   "cat": "Aderezos / condimentos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 393,
    "d": "MAYONESA HELLMANN´S X500G",
    "p": 2079.99,
@@ -3480,15 +3453,6 @@
    "d": "MAYONESA NATURA X 250G",
    "p": 1564.43,
    "b": 12,
-   "cat": "Aderezos / condimentos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 489,
-   "d": "MAYONESA HELLMANS X118GR CAJA X20",
-   "p": 12029.0,
-   "b": null,
    "cat": "Aderezos / condimentos",
    "s": true,
    "q": false
@@ -3530,6 +3494,15 @@
    "q": false
   },
   {
+   "c": 867,
+   "d": "PAGO CRUZADO CTA CTE",
+   "p": 1.0,
+   "b": null,
+   "cat": "Administrativos items",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 15,
    "d": "QUESO UNTABLE LS CLASICO 290G",
    "p": 3414.62,
@@ -3542,15 +3515,6 @@
    "c": 16,
    "d": "FINLANDIA CLASICO X180G",
    "p": 2562.82,
-   "b": 12,
-   "cat": "Quesos untables",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 17,
-   "d": "FINLANDIA LIGHT X180G",
-   "p": 2562.27,
    "b": 12,
    "cat": "Quesos untables",
    "s": true,
@@ -3782,29 +3746,11 @@
    "q": false
   },
   {
-   "c": 1113,
-   "d": "LECHE LS SACHET ZERO LACTOSA 1L",
-   "p": 1814.0,
-   "b": null,
-   "cat": "Leches",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1261,
    "d": "LECHE LA CAMPECHANA",
    "p": 1399.99,
    "b": 8,
    "cat": "Leches",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 12,
-   "d": "YOG LS FIRME X190G FRUTILLA",
-   "p": 1669.53,
-   "b": 20,
-   "cat": "Yogures",
    "s": true,
    "q": false
   },
@@ -3917,15 +3863,6 @@
    "q": false
   },
   {
-   "c": 642,
-   "d": "YOG LS BEBIBLE X900 VAINILLA",
-   "p": 2436.0,
-   "b": 20,
-   "cat": "Yogures",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 643,
    "d": "YOG LS BEBIBLE X900 FRUTILLA",
    "p": 2436.0,
@@ -3971,15 +3908,6 @@
    "q": false
   },
   {
-   "c": 378,
-   "d": "RED POINT COMUN X20",
-   "p": 15508.8,
-   "b": null,
-   "cat": "Cigarrillos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 380,
    "d": "RED POINT BOX X10",
    "p": 9504.8,
@@ -3991,7 +3919,7 @@
   {
    "c": 382,
    "d": "MASTER COMUN",
-   "p": 12772.0,
+   "p": 13392.0,
    "b": 20,
    "cat": "Cigarrillos",
    "s": true,
@@ -4358,15 +4286,6 @@
    "q": false
   },
   {
-   "c": 1092,
-   "d": "CREMA TREMBLAY X200CC",
-   "p": 1659.59,
-   "b": 12,
-   "cat": "Cremas / mantecas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1228,
    "d": "CREMA DE LECHE CREMIGAL 190G",
    "p": 1725.65,
@@ -4416,6 +4335,15 @@
    "d": "PURE DE TOMATE LA HUERTA X530G",
    "p": 770.0,
    "b": 12,
+   "cat": "Conservas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 217,
+   "d": "PURE DE TOMATE MOLTO X 520GRS",
+   "p": 714.99,
+   "b": 24,
    "cat": "Conservas",
    "s": true,
    "q": false
@@ -4655,10 +4583,19 @@
    "q": false
   },
   {
-   "c": 314,
-   "d": "SOL PAMPEANO TALLARIN X500G",
-   "p": 772.2,
-   "b": 20,
+   "c": 312,
+   "d": "MONTE LIRIO AL HUEVO N4 NIDO",
+   "p": 1926.4,
+   "b": 10,
+   "cat": "Fideos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 313,
+   "d": "MONTE LIRIO AL HUEVO N3 NIDO",
+   "p": 1926.4,
+   "b": 10,
    "cat": "Fideos",
    "s": true,
    "q": false
