@@ -1,5 +1,5 @@
 {
- "fecha": "1/12/2026",
+ "fecha": "2/12/2026",
  "productos": [
   {
    "c": 176,
@@ -464,6 +464,15 @@
    "c": 1079,
    "d": "SALAME TIPO CRIOLLO",
    "p": 10000.0,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1090,
+   "d": "BARRA DAMBO TREMBLAY",
+   "p": 9873.85,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -1362,7 +1371,25 @@
   },
   {
    "c": 1295,
-   "d": "SIDRA FIESTITA MANZANA X6",
+   "d": "FIESTITA SIN ALCOHOL MANZANA X6",
+   "p": 18285.0,
+   "b": null,
+   "cat": "Sidras",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1296,
+   "d": "FIESTITA SIN ALCOHOL ANANA X6",
+   "p": 18285.0,
+   "b": null,
+   "cat": "Sidras",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1297,
+   "d": "FIESTITA SIN ALCOHOL MULTIFRUTA X6",
    "p": 18285.0,
    "b": null,
    "cat": "Sidras",
@@ -3494,6 +3521,15 @@
    "q": false
   },
   {
+   "c": 489,
+   "d": "MAYONESA HELLMANS X118GR CAJA X20",
+   "p": 12029.0,
+   "b": null,
+   "cat": "Aderezos / condimentos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 631,
    "d": "SAVORA X250GRS",
    "p": 1385.01,
@@ -3535,24 +3571,6 @@
    "p": 21463.41,
    "b": null,
    "cat": "Aderezos / condimentos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 866,
-   "d": "DESCUENTO",
-   "p": 1.0,
-   "b": null,
-   "cat": "Administrativos items",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 867,
-   "d": "PAGO CRUZADO CTA CTE",
-   "p": 1.0,
-   "b": null,
-   "cat": "Administrativos items",
    "s": true,
    "q": false
   },
@@ -3773,9 +3791,9 @@
    "q": false
   },
   {
-   "c": 752,
-   "d": "LECHE CHOCOLATADA CINDOR X1L",
-   "p": 5939.81,
+   "c": 947,
+   "d": "LECHE CENTRAL LECHERA X1LT",
+   "p": 1264.22,
    "b": 12,
    "cat": "Leches",
    "s": true,
@@ -3830,15 +3848,6 @@
    "c": 21,
    "d": "YOG LS FIRME X120G X2 FRUTILLA",
    "p": 2196.45,
-   "b": null,
-   "cat": "Yogures",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 29,
-   "d": "YOGUR BEBIBLE CREMIGAL VAINILLA X 900CC.",
-   "p": 1278.15,
    "b": null,
    "cat": "Yogures",
    "s": true,
@@ -4340,6 +4349,15 @@
    "q": false
   },
   {
+   "c": 1092,
+   "d": "CREMA TREMBLAY X200CC",
+   "p": 1659.59,
+   "b": 12,
+   "cat": "Cremas / mantecas",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1228,
    "d": "CREMA DE LECHE CREMIGAL 190G",
    "p": 1725.65,
@@ -4583,6 +4601,15 @@
    "q": false
   },
   {
+   "c": 300,
+   "d": "SOL PAMPEANO SPAGUETTI X500",
+   "p": 772.2,
+   "b": 20,
+   "cat": "Fideos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 301,
    "d": "SOL PAMPEANO MOSTACHOL RAYADO X500GRS",
    "p": 772.2,
@@ -4637,6 +4664,15 @@
    "q": false
   },
   {
+   "c": 314,
+   "d": "SOL PAMPEANO TALLARIN X500G",
+   "p": 772.2,
+   "b": 20,
+   "cat": "Fideos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 325,
    "d": "SOL PAMPEANO CODITO X500G",
    "p": 772.2,
@@ -4686,6 +4722,15 @@
    "d": "SOL PAMPEANO DEDALITOS X 500G",
    "p": 772.2,
    "b": 15,
+   "cat": "Fideos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 538,
+   "d": "SOL PAMPEANO FORATTI",
+   "p": 803.33,
+   "b": 20,
    "cat": "Fideos",
    "s": true,
    "q": false
