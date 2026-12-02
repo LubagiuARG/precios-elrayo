@@ -1100,15 +1100,6 @@
    "q": false
   },
   {
-   "c": 1022,
-   "d": "PLACER 1.5 POMELO ROSADO",
-   "p": 5850.0,
-   "b": null,
-   "cat": "Jugos / aguas saborizadas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 343,
    "d": "LYSOFORM AEROSOL ORIGINAL 285ML",
    "p": 4000.0,
@@ -1415,6 +1406,15 @@
    "q": false
   },
   {
+   "c": 1270,
+   "d": "CAJON DE HUEVOS ORIGINAL GRANDE",
+   "p": 50000.0,
+   "b": null,
+   "cat": "Varios",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1271,
    "d": "CAJON DE HUEVOS ORIGINAL MEDIANO",
    "p": 48000.0,
@@ -1569,8 +1569,8 @@
   },
   {
    "c": 142,
-   "d": "CHAMP FEDERICO DE ALVEAR EXTRA DULCE X6",
-   "p": 22099.95,
+   "d": "FEDERICO DE ALVEAR EXTRA DULCE X6",
+   "p": 20100.18,
    "b": null,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
@@ -1623,8 +1623,8 @@
   },
   {
    "c": 727,
-   "d": "CHAMP. FEDERICO DE ALVEAR EXTRA BRUT X6",
-   "p": 22100.0,
+   "d": "FEDERICO DE ALVEAR EXTRA BRUT X6",
+   "p": 20100.18,
    "b": null,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
@@ -1685,6 +1685,24 @@
    "q": false
   },
   {
+   "c": 1298,
+   "d": "FEDERICO DE ALVEAR DULCE X6",
+   "p": 20100.18,
+   "b": null,
+   "cat": "Aperitivos / bebidas con alcohol",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1299,
+   "d": "FEDERICO DE ALVEAR ROSADO DULCE X6",
+   "p": 20100.18,
+   "b": null,
+   "cat": "Aperitivos / bebidas con alcohol",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 563,
    "d": "HAMBURGUESA WHIM ROJO X 4",
    "p": 2809.91,
@@ -1698,15 +1716,6 @@
    "d": "CAJA DE HAMBURGUESAS KANDY X 40 X 110GR.",
    "p": 20210.25,
    "b": null,
-   "cat": "Congelados",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1149,
-   "d": "PATY CLASICO X2",
-   "p": 3149.44,
-   "b": 30,
    "cat": "Congelados",
    "s": true,
    "q": false
@@ -2194,6 +2203,15 @@
    "p": 33925.0,
    "b": null,
    "cat": "Línea Coca-Cola",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 483,
+   "d": "MANAOS COLA 2.25 X6",
+   "p": 8350.0,
+   "b": null,
+   "cat": "Manaos",
    "s": true,
    "q": false
   },
@@ -3440,6 +3458,15 @@
    "q": false
   },
   {
+   "c": 223,
+   "d": "MAYONESA NATURA X 125GRS CAJA X20",
+   "p": 12399.99,
+   "b": null,
+   "cat": "Aderezos / condimentos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 393,
    "d": "MAYONESA HELLMANN´S X500G",
    "p": 2079.99,
@@ -3458,9 +3485,18 @@
    "q": false
   },
   {
+   "c": 395,
+   "d": "MAYONESA HELLMANNS X250G",
+   "p": 1286.01,
+   "b": 24,
+   "cat": "Aderezos / condimentos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 631,
    "d": "SAVORA X250GRS",
-   "p": 1263.9,
+   "p": 1385.01,
    "b": 24,
    "cat": "Aderezos / condimentos",
    "s": true,
@@ -3490,6 +3526,24 @@
    "p": 5719.89,
    "b": 8,
    "cat": "Aderezos / condimentos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1173,
+   "d": "SAVORA X60GR CAJA X30",
+   "p": 21463.41,
+   "b": null,
+   "cat": "Aderezos / condimentos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 866,
+   "d": "DESCUENTO",
+   "p": 1.0,
+   "b": null,
+   "cat": "Administrativos items",
    "s": true,
    "q": false
   },
@@ -3658,7 +3712,7 @@
   {
    "c": 156,
    "d": "LECHE LS BOTELLA DESCREM N1 X1L",
-   "p": 2042.46,
+   "p": 1790.0,
    "b": 6,
    "cat": "Leches",
    "s": true,
@@ -4493,15 +4547,6 @@
    "q": false
   },
   {
-   "c": 1161,
-   "d": "TAPAS EMPANADA ROTISERA X12 DOÑA GRINGA",
-   "p": 1419.0,
-   "b": null,
-   "cat": "Frescos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 251,
    "d": "SPEED XL X12",
    "p": 25885.44,
@@ -4533,15 +4578,6 @@
    "d": "SOL PAMPEANO TIRABUZON X500GRS",
    "p": 772.2,
    "b": 15,
-   "cat": "Fideos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 300,
-   "d": "SOL PAMPEANO SPAGUETTI X500",
-   "p": 772.2,
-   "b": 20,
    "cat": "Fideos",
    "s": true,
    "q": false
