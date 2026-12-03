@@ -1,5 +1,5 @@
 {
- "fecha": "2/12/2026",
+ "fecha": "3/12/2026",
  "productos": [
   {
    "c": 176,
@@ -182,15 +182,6 @@
    "q": false
   },
   {
-   "c": 106,
-   "d": "CHEDDAR FINLANDIA LS X KG",
-   "p": 13017.36,
-   "b": null,
-   "cat": "Fiambres / quesos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 107,
    "d": "FIAMBRIN LS X KG",
    "p": 13363.13,
@@ -203,6 +194,15 @@
    "c": 108,
    "d": "SARDO NEGRO ELOGIO",
    "p": 15784.86,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 111,
+   "d": "QUESO DE CERDO BIERZO",
+   "p": 4859.66,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -301,7 +301,7 @@
   {
    "c": 421,
    "d": "QUESO CREMOSO PUNTA DE AGUA XKG.",
-   "p": 8500.0,
+   "p": 8199.99,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -347,6 +347,15 @@
    "c": 510,
    "d": "PALETA DE CERDO 4 CONDES",
    "p": 7039.46,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 520,
+   "d": "FIAMBRE COCIDO PATA DE CERDO BIERZO",
+   "p": 10748.12,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -560,18 +569,9 @@
    "q": false
   },
   {
-   "c": 227,
-   "d": "GALLE PITUSAS BLACK X130G",
-   "p": 849.74,
-   "b": 30,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 291,
    "d": "PEPAS TRIO X500GRS",
-   "p": 1666.39,
+   "p": 1692.8,
    "b": 10,
    "cat": "Galletitas",
    "s": true,
@@ -580,7 +580,7 @@
   {
    "c": 294,
    "d": "PEPAS TRICHOC TRIO X500GRS",
-   "p": 1797.82,
+   "p": 1826.81,
    "b": 10,
    "cat": "Galletitas",
    "s": true,
@@ -607,24 +607,6 @@
   {
    "c": 370,
    "d": "GALLE PITUSAS JALEA FRAMB X140G",
-   "p": 849.74,
-   "b": 30,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 372,
-   "d": "GALLE PITUSAS FRUTILLA X160G",
-   "p": 849.74,
-   "b": 30,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 373,
-   "d": "GALLE PITUSAS CHOCOLATE X160G",
    "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
@@ -659,26 +641,8 @@
    "q": false
   },
   {
-   "c": 552,
-   "d": "GALLE PARNOR MOROCHITAS X140G",
-   "p": 792.85,
-   "b": 30,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 553,
    "d": "GALLE PARNOR PEPITAS X160G",
-   "p": 792.85,
-   "b": 30,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 555,
-   "d": "GALLE PARNOR MANTECADAS X170G",
    "p": 792.85,
    "b": 30,
    "cat": "Galletitas",
@@ -715,15 +679,6 @@
   {
    "c": 559,
    "d": "GALLE PARNOR BARRIT MEMBRILLO X160G",
-   "p": 792.85,
-   "b": 30,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 560,
-   "d": "GALLE PARNOR SUAVECITAS X140G",
    "p": 792.85,
    "b": 30,
    "cat": "Galletitas",
@@ -849,7 +804,7 @@
   },
   {
    "c": 1133,
-   "d": "PEPAS TOCOÑATO X1KG",
+   "d": "GALL TOCOÑATO PEPAS X1KG",
    "p": 2450.0,
    "b": 5,
    "cat": "Galletitas",
@@ -858,7 +813,7 @@
   },
   {
    "c": 1134,
-   "d": "PEPAS TOCOÑATO X400GR",
+   "d": "GALL TOCOÑATO PEPAS X400GR",
    "p": 1060.0,
    "b": 12,
    "cat": "Galletitas",
@@ -867,7 +822,7 @@
   },
   {
    "c": 1135,
-   "d": "PEPAS TOCOÑATO X200GR",
+   "d": "GALL TOCOÑATO PEPAS X200GR",
    "p": 600.14,
    "b": 24,
    "cat": "Galletitas",
@@ -894,7 +849,7 @@
   },
   {
    "c": 1177,
-   "d": "GALL ESTRELLITAS X400GR",
+   "d": "GALL TOCOÑATO ESTRELLITAS X400GR",
    "p": 1220.0,
    "b": 12,
    "cat": "Galletitas",
@@ -903,7 +858,7 @@
   },
   {
    "c": 1178,
-   "d": "GALLE TONITAS X400GR",
+   "d": "GALL TOCOÑATO TONITAS X400GR",
    "p": 1220.0,
    "b": 12,
    "cat": "Galletitas",
@@ -939,7 +894,7 @@
   },
   {
    "c": 1276,
-   "d": "PEPAS TOCOÑATO CHIPS X400GR",
+   "d": "GALL TOCOÑATO PEPAS CHIPS X400GR",
    "p": 1300.0,
    "b": 12,
    "cat": "Galletitas",
@@ -1002,7 +957,7 @@
   },
   {
    "c": 268,
-   "d": "AGUA VILLAMANAOS X2L PACK X 6",
+   "d": "AGUA VILLA MANAOS X2L PACK X 6",
    "p": 3811.5,
    "b": null,
    "cat": "Jugos / aguas saborizadas",
@@ -1101,7 +1056,7 @@
   },
   {
    "c": 977,
-   "d": "AGUA MANAOS BIDON X6LT",
+   "d": "AGUA VILLA MANAOS BIDON X6LT",
    "p": 1897.5,
    "b": null,
    "cat": "Jugos / aguas saborizadas",
@@ -1372,7 +1327,7 @@
   {
    "c": 1295,
    "d": "FIESTITA SIN ALCOHOL MANZANA X6",
-   "p": 18285.0,
+   "p": 17879.99,
    "b": null,
    "cat": "Sidras",
    "s": true,
@@ -1381,7 +1336,7 @@
   {
    "c": 1296,
    "d": "FIESTITA SIN ALCOHOL ANANA X6",
-   "p": 18285.0,
+   "p": 17879.99,
    "b": null,
    "cat": "Sidras",
    "s": true,
@@ -1390,7 +1345,7 @@
   {
    "c": 1297,
    "d": "FIESTITA SIN ALCOHOL MULTIFRUTA X6",
-   "p": 18285.0,
+   "p": 17879.99,
    "b": null,
    "cat": "Sidras",
    "s": true,
@@ -1426,7 +1381,7 @@
   {
    "c": 1265,
    "d": "ENCENDEDOR CANCUN X50",
-   "p": 12500.0,
+   "p": 9999.99,
    "b": null,
    "cat": "Varios",
    "s": true,
@@ -1568,15 +1523,6 @@
    "q": false
   },
   {
-   "c": 1139,
-   "d": "COLON SELECTO FRUTOS ROJOS",
-   "p": 8750.0,
-   "b": 6,
-   "cat": "Vinos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1140,
    "d": "COLON SELECTO DURAZNO",
    "p": 8750.0,
@@ -1640,6 +1586,15 @@
    "q": false
   },
   {
+   "c": 582,
+   "d": "GANCIA X950ML",
+   "p": 5874.3,
+   "b": 12,
+   "cat": "Aperitivos / bebidas con alcohol",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 726,
    "d": "VODKA SKYY COSMIC X750 ML",
    "p": 9000.0,
@@ -1660,7 +1615,7 @@
   {
    "c": 869,
    "d": "FERNANDITO DOBLE X6",
-   "p": 5301.96,
+   "p": 5405.92,
    "b": null,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
@@ -1724,6 +1679,33 @@
    "c": 1299,
    "d": "FEDERICO DE ALVEAR ROSADO DULCE X6",
    "p": 20100.18,
+   "b": null,
+   "cat": "Aperitivos / bebidas con alcohol",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1300,
+   "d": "ESPUMANTE MUMM CUVEE EXTRA BRUT X750",
+   "p": 6534.26,
+   "b": null,
+   "cat": "Aperitivos / bebidas con alcohol",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1301,
+   "d": "ESPUMANTE MUMM LEGER SPRITZ X750",
+   "p": 6534.26,
+   "b": null,
+   "cat": "Aperitivos / bebidas con alcohol",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1302,
+   "d": "ESPUMANTE MUMM LEGER X750",
+   "p": 6534.26,
    "b": null,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
@@ -1874,42 +1856,6 @@
    "q": false
   },
   {
-   "c": 1124,
-   "d": "ACEITUNAS ARILART VERDE X500G",
-   "p": 2915.55,
-   "b": 12,
-   "cat": "Aceitunas y encurtidos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1125,
-   "d": "ACEITUNAS ARILART RODAJAS X400G",
-   "p": 2665.7,
-   "b": 12,
-   "cat": "Aceitunas y encurtidos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1126,
-   "d": "ACEITUNAS ARILART SIN CAROZO X400G",
-   "p": 3452.3,
-   "b": 12,
-   "cat": "Aceitunas y encurtidos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1127,
-   "d": "ACEITUNAS ARILART RELLENAS X500G",
-   "p": 3553.0,
-   "b": 12,
-   "cat": "Aceitunas y encurtidos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1128,
    "d": "ACEITUNAS ARILART RELLENAS X80G",
    "p": 1003.2,
@@ -1951,15 +1897,6 @@
    "p": 1640.65,
    "b": 8,
    "cat": "Aceitunas y encurtidos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 520,
-   "d": "FIAMBRE COCIDO PATA DE CERDO BIERZO",
-   "p": 10748.12,
-   "b": null,
-   "cat": "Bierzo",
    "s": true,
    "q": false
   },
@@ -2236,7 +2173,7 @@
   {
    "c": 483,
    "d": "MANAOS COLA 2.25 X6",
-   "p": 8350.0,
+   "p": 8199.99,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2245,7 +2182,7 @@
   {
    "c": 806,
    "d": "MANAOS NARANJA X2.25 X6",
-   "p": 8350.0,
+   "p": 8199.99,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2254,7 +2191,7 @@
   {
    "c": 807,
    "d": "MANAOS POMELO BLANCO X2.25 X6",
-   "p": 8350.0,
+   "p": 8199.99,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2263,7 +2200,7 @@
   {
    "c": 816,
    "d": "MANAOS LIMA LIMON 2.25 X6",
-   "p": 8350.0,
+   "p": 8199.99,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2281,7 +2218,7 @@
   {
    "c": 861,
    "d": "MANAOS MANZANA 2.25 X6",
-   "p": 8350.0,
+   "p": 8199.99,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2290,7 +2227,7 @@
   {
    "c": 892,
    "d": "MANAOS POMELO ROSADO X2.25 X6",
-   "p": 8350.0,
+   "p": 8199.99,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2344,7 +2281,7 @@
   {
    "c": 184,
    "d": "HARINA BURZACO 000 X1KG",
-   "p": 710.0,
+   "p": 650.0,
    "b": 10,
    "cat": "Harinas",
    "s": true,
@@ -2362,7 +2299,7 @@
   {
    "c": 477,
    "d": "HARINA BURZACO 0000 1KG",
-   "p": 836.52,
+   "p": 790.0,
    "b": 10,
    "cat": "Harinas",
    "s": true,
@@ -2461,7 +2398,7 @@
   {
    "c": 645,
    "d": "ACEITE GIRASOL FINCA EL LAZO X850ML",
-   "p": 1999.99,
+   "p": 1959.0,
    "b": 12,
    "cat": "Aceites",
    "s": true,
@@ -2506,7 +2443,7 @@
   {
    "c": 647,
    "d": "AZUCAR FINCA EL LAZO",
-   "p": 929.99,
+   "p": 899.99,
    "b": 10,
    "cat": "Azúcar / endulzantes",
    "s": true,
@@ -3820,7 +3757,7 @@
   {
    "c": 1261,
    "d": "LECHE LA CAMPECHANA",
-   "p": 1399.99,
+   "p": 1350.0,
    "b": 8,
    "cat": "Leches",
    "s": true,
@@ -3848,6 +3785,15 @@
    "c": 21,
    "d": "YOG LS FIRME X120G X2 FRUTILLA",
    "p": 2196.45,
+   "b": null,
+   "cat": "Yogures",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 29,
+   "d": "YOGUR BEBIBLE CREMIGAL VAINILLA X 900CC.",
+   "p": 1278.15,
    "b": null,
    "cat": "Yogures",
    "s": true,
@@ -3975,15 +3921,6 @@
    "d": "RED POINT BOX X10",
    "p": 9504.8,
    "b": null,
-   "cat": "Cigarrillos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 382,
-   "d": "MASTER COMUN",
-   "p": 13392.0,
-   "b": 20,
    "cat": "Cigarrillos",
    "s": true,
    "q": false
@@ -4263,15 +4200,6 @@
    "d": "CREMA LS COCINAR X330ML",
    "p": 3465.82,
    "b": 12,
-   "cat": "Cremas / mantecas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 39,
-   "d": "CREMA LS COCINAR X200ML",
-   "p": 2259.8,
-   "b": 24,
    "cat": "Cremas / mantecas",
    "s": true,
    "q": false
@@ -4801,7 +4729,7 @@
   {
    "c": 1065,
    "d": "FUSARELLO AL HUEVO N2",
-   "p": 1320.0,
+   "p": 1265.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -4810,7 +4738,7 @@
   {
    "c": 1066,
    "d": "FUSARELLO AL HUEVO N3",
-   "p": 1320.0,
+   "p": 1265.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -4819,7 +4747,7 @@
   {
    "c": 1068,
    "d": "FUSARELLO ESPINACA",
-   "p": 1320.0,
+   "p": 1265.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -4828,7 +4756,7 @@
   {
    "c": 1069,
    "d": "FUSARELLO MORRON",
-   "p": 1320.0,
+   "p": 1265.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -4837,7 +4765,7 @@
   {
    "c": 1080,
    "d": "FUSARELLO AL HUEVO N1",
-   "p": 1320.0,
+   "p": 1265.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
