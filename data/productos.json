@@ -1,5 +1,5 @@
 {
- "fecha": "3/12/2026",
+ "fecha": "4/12/2026",
  "productos": [
   {
    "c": 176,
@@ -49,7 +49,7 @@
   {
    "c": 574,
    "d": "CERVEZA 361 PACK X6 X1L",
-   "p": 9188.0,
+   "p": 9657.25,
    "b": null,
    "cat": "Cervezas",
    "s": true,
@@ -182,6 +182,15 @@
    "q": false
   },
   {
+   "c": 106,
+   "d": "CHEDDAR FINLANDIA LS X KG",
+   "p": 13017.36,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 107,
    "d": "FIAMBRIN LS X KG",
    "p": 13363.13,
@@ -301,7 +310,7 @@
   {
    "c": 421,
    "d": "QUESO CREMOSO PUNTA DE AGUA XKG.",
-   "p": 8199.99,
+   "p": 8500.0,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -452,15 +461,6 @@
    "q": false
   },
   {
-   "c": 1034,
-   "d": "CREMOSO LAS VARAS",
-   "p": 7400.0,
-   "b": null,
-   "cat": "Fiambres / quesos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1057,
    "d": "PATEGRAS LAS TRES R",
    "p": 10340.0,
@@ -545,15 +545,6 @@
    "c": 1225,
    "d": "CREMOSO SANCARLINA",
    "p": 6200.0,
-   "b": null,
-   "cat": "Fiambres / quesos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1249,
-   "d": "BARRA TYBO SANCARLINA",
-   "p": 8195.0,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -1019,15 +1010,6 @@
    "q": false
   },
   {
-   "c": 713,
-   "d": "PLACER X 500 MANZANA X12",
-   "p": 5526.15,
-   "b": null,
-   "cat": "Jugos / aguas saborizadas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 715,
    "d": "PLACER X500 ANANA X12",
    "p": 5526.15,
@@ -1289,6 +1271,15 @@
    "q": false
   },
   {
+   "c": 460,
+   "d": "FRESA FIZZ DEL VALLE 720CC X6",
+   "p": 19000.0,
+   "b": null,
+   "cat": "Sidras",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 652,
    "d": "SIDRA ORO DULCE X6",
    "p": 14800.0,
@@ -1317,9 +1308,9 @@
   },
   {
    "c": 1294,
-   "d": "SIDRA DEL VALLE X 720CC",
-   "p": 2495.9,
-   "b": 6,
+   "d": "SIDRA DEL VALLE X720CC X6",
+   "p": 14975.46,
+   "b": null,
    "cat": "Sidras",
    "s": true,
    "q": false
@@ -1327,7 +1318,7 @@
   {
    "c": 1295,
    "d": "FIESTITA SIN ALCOHOL MANZANA X6",
-   "p": 17879.99,
+   "p": 18285.0,
    "b": null,
    "cat": "Sidras",
    "s": true,
@@ -1336,7 +1327,7 @@
   {
    "c": 1296,
    "d": "FIESTITA SIN ALCOHOL ANANA X6",
-   "p": 17879.99,
+   "p": 18285.0,
    "b": null,
    "cat": "Sidras",
    "s": true,
@@ -1345,7 +1336,16 @@
   {
    "c": 1297,
    "d": "FIESTITA SIN ALCOHOL MULTIFRUTA X6",
-   "p": 17879.99,
+   "p": 18285.0,
+   "b": null,
+   "cat": "Sidras",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1322,
+   "d": "CLERICO FIZZ DEL VALLE X720CC X6",
+   "p": 19500.0,
    "b": null,
    "cat": "Sidras",
    "s": true,
@@ -1381,7 +1381,7 @@
   {
    "c": 1265,
    "d": "ENCENDEDOR CANCUN X50",
-   "p": 9999.99,
+   "p": 12500.0,
    "b": null,
    "cat": "Varios",
    "s": true,
@@ -1523,6 +1523,15 @@
    "q": false
   },
   {
+   "c": 1139,
+   "d": "COLON SELECTO FRUTOS ROJOS",
+   "p": 8750.0,
+   "b": 6,
+   "cat": "Vinos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1140,
    "d": "COLON SELECTO DURAZNO",
    "p": 8750.0,
@@ -1536,6 +1545,15 @@
    "d": "VINO ESTANCIA MENDOZA MALBEC 750CC X6",
    "p": 16500.0,
    "b": null,
+   "cat": "Vinos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1303,
+   "d": "COLON SELECTO ROSADO DULCE",
+   "p": 8750.0,
+   "b": 6,
    "cat": "Vinos",
    "s": true,
    "q": false
@@ -1615,7 +1633,7 @@
   {
    "c": 869,
    "d": "FERNANDITO DOBLE X6",
-   "p": 5405.92,
+   "p": 5301.96,
    "b": null,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
@@ -1626,15 +1644,6 @@
    "d": "PETACAS CRIADORES WHISKY X12",
    "p": 22440.0,
    "b": null,
-   "cat": "Aperitivos / bebidas con alcohol",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 990,
-   "d": "PLATO VOLADOR BERRIES 750CC",
-   "p": 8100.0,
-   "b": 6,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
    "q": false
@@ -1802,9 +1811,45 @@
    "q": false
   },
   {
+   "c": 1114,
+   "d": "ACEITUNAS ARILART VERD ENT CLAS X5KG",
+   "p": 27326.0,
+   "b": null,
+   "cat": "Aceitunas y encurtidos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1115,
+   "d": "ACEITUNAS ARILART VERD ENT CHICA X5KG",
+   "p": 22446.0,
+   "b": null,
+   "cat": "Aceitunas y encurtidos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1116,
    "d": "ACEITUNAS ARILART VERD RODAJAS X4KG",
    "p": 24662.0,
+   "b": null,
+   "cat": "Aceitunas y encurtidos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1117,
+   "d": "PICKLES MIXTOS ARILART X2KG",
+   "p": 10138.4,
+   "b": null,
+   "cat": "Aceitunas y encurtidos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1118,
+   "d": "PEPINILLOS ARILART X2KG",
+   "p": 17993.48,
    "b": null,
    "cat": "Aceitunas y encurtidos",
    "s": true,
@@ -1896,6 +1941,51 @@
    "d": "ACEITUNAS ARILART SIN CAROZO X150G",
    "p": 1640.65,
    "b": 8,
+   "cat": "Aceitunas y encurtidos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1317,
+   "d": "ACEITUNAS ARILART VERD ENT CLAS X2KG",
+   "p": 11787.6,
+   "b": null,
+   "cat": "Aceitunas y encurtidos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1318,
+   "d": "ACEITUNAS ARILART VERD ENT CLAS X1.5KG",
+   "p": 12456.4,
+   "b": null,
+   "cat": "Aceitunas y encurtidos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1319,
+   "d": "PICKLES MIXTOS ARILART X200G",
+   "p": 2010.2,
+   "b": null,
+   "cat": "Aceitunas y encurtidos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1320,
+   "d": "PEPINILLOS ARILART X200G",
+   "p": 2723.84,
+   "b": null,
+   "cat": "Aceitunas y encurtidos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1321,
+   "d": "AJIES EN VINAGRE ARILART X110GR",
+   "p": 2643.85,
+   "b": null,
    "cat": "Aceitunas y encurtidos",
    "s": true,
    "q": false
@@ -2135,15 +2225,6 @@
    "q": false
   },
   {
-   "c": 1279,
-   "d": "JUGO TANG POMELO ROSADO",
-   "p": 6900.0,
-   "b": null,
-   "cat": "Jugos en sobres",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 11,
    "d": "FLAN CREMIGAL X120G",
    "p": 573.16,
@@ -2173,7 +2254,7 @@
   {
    "c": 483,
    "d": "MANAOS COLA 2.25 X6",
-   "p": 8199.99,
+   "p": 8350.0,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2182,7 +2263,7 @@
   {
    "c": 806,
    "d": "MANAOS NARANJA X2.25 X6",
-   "p": 8199.99,
+   "p": 8350.0,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2191,7 +2272,7 @@
   {
    "c": 807,
    "d": "MANAOS POMELO BLANCO X2.25 X6",
-   "p": 8199.99,
+   "p": 8350.0,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2200,7 +2281,7 @@
   {
    "c": 816,
    "d": "MANAOS LIMA LIMON 2.25 X6",
-   "p": 8199.99,
+   "p": 8350.0,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2218,7 +2299,7 @@
   {
    "c": 861,
    "d": "MANAOS MANZANA 2.25 X6",
-   "p": 8199.99,
+   "p": 8350.0,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2227,7 +2308,7 @@
   {
    "c": 892,
    "d": "MANAOS POMELO ROSADO X2.25 X6",
-   "p": 8199.99,
+   "p": 8350.0,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2281,7 +2362,7 @@
   {
    "c": 184,
    "d": "HARINA BURZACO 000 X1KG",
-   "p": 650.0,
+   "p": 710.0,
    "b": 10,
    "cat": "Harinas",
    "s": true,
@@ -2299,7 +2380,7 @@
   {
    "c": 477,
    "d": "HARINA BURZACO 0000 1KG",
-   "p": 790.0,
+   "p": 836.52,
    "b": 10,
    "cat": "Harinas",
    "s": true,
@@ -2398,7 +2479,7 @@
   {
    "c": 645,
    "d": "ACEITE GIRASOL FINCA EL LAZO X850ML",
-   "p": 1959.0,
+   "p": 1999.99,
    "b": 12,
    "cat": "Aceites",
    "s": true,
@@ -2443,7 +2524,7 @@
   {
    "c": 647,
    "d": "AZUCAR FINCA EL LAZO",
-   "p": 899.99,
+   "p": 929.99,
    "b": 10,
    "cat": "Azúcar / endulzantes",
    "s": true,
@@ -2468,6 +2549,15 @@
    "q": false
   },
   {
+   "c": 271,
+   "d": "PAN LACTAL DE MESA BLANCO NEVARES",
+   "p": 1280.0,
+   "b": null,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 567,
    "d": "PAN DE HAMBURGUESAS PANAZO X4",
    "p": 1294.61,
@@ -2477,10 +2567,28 @@
    "q": false
   },
   {
+   "c": 663,
+   "d": "PAN DULCE BENJAMIN C/FRUTA 400GR.",
+   "p": 2055.63,
+   "b": 8,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 664,
    "d": "PAN DULCE BENJAMIN C/CHIP 400GR",
    "p": 2186.25,
    "b": 8,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 889,
+   "d": "PAN LACTAL SALVADO NEVARES",
+   "p": 1460.0,
+   "b": null,
    "cat": "Panificados",
    "s": true,
    "q": false
@@ -2544,6 +2652,96 @@
    "d": "REBOZADOR LLENITA X5KG",
    "p": 7935.0,
    "b": null,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1304,
+   "d": "PAN LACTAL FAMILIAR BLANCO EL REMANZO",
+   "p": 1280.0,
+   "b": 10,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1306,
+   "d": "PAN SEMILLADO CHICO EL REMANZO",
+   "p": 1280.0,
+   "b": 15,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1307,
+   "d": "PAN LACTAL BLANCO CHICO EL REMANZO",
+   "p": 1090.0,
+   "b": 15,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1309,
+   "d": "PAN DE CAMPO CHICO EL REMANZO",
+   "p": 1090.0,
+   "b": 15,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1311,
+   "d": "PAN DE HAMBURGUESA EL REMANZO",
+   "p": 810.0,
+   "b": 15,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1312,
+   "d": "PAN MASA MADRE PREMIUM EL REMANZO",
+   "p": 1690.0,
+   "b": 10,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1313,
+   "d": "PAN BRIOCHE PREMIUN EL REMANZO",
+   "p": 1690.0,
+   "b": 10,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1314,
+   "d": "PAN SALVADO SEMILLAS PREMIUM EL REMANZO",
+   "p": 1690.0,
+   "b": 10,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1315,
+   "d": "PAN DE PANCHO LARGO EL REMANZO",
+   "p": 1008.0,
+   "b": 10,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1316,
+   "d": "PAN HAMBURGUESA GRANDE EL REMANZO",
+   "p": 990.0,
+   "b": 15,
    "cat": "Panificados",
    "s": true,
    "q": false
@@ -3755,9 +3953,18 @@
    "q": false
   },
   {
+   "c": 1113,
+   "d": "LECHE LS SACHET ZERO LACTOSA 1L",
+   "p": 1814.0,
+   "b": null,
+   "cat": "Leches",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1261,
    "d": "LECHE LA CAMPECHANA",
-   "p": 1350.0,
+   "p": 1399.99,
    "b": 8,
    "cat": "Leches",
    "s": true,
@@ -3785,15 +3992,6 @@
    "c": 21,
    "d": "YOG LS FIRME X120G X2 FRUTILLA",
    "p": 2196.45,
-   "b": null,
-   "cat": "Yogures",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 29,
-   "d": "YOGUR BEBIBLE CREMIGAL VAINILLA X 900CC.",
-   "p": 1278.15,
    "b": null,
    "cat": "Yogures",
    "s": true,
@@ -3917,9 +4115,45 @@
    "q": false
   },
   {
+   "c": 378,
+   "d": "RED POINT COMUN X20",
+   "p": 15508.8,
+   "b": null,
+   "cat": "Cigarrillos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 380,
    "d": "RED POINT BOX X10",
    "p": 9504.8,
+   "b": null,
+   "cat": "Cigarrillos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 382,
+   "d": "MASTER COMUN",
+   "p": 13392.0,
+   "b": 20,
+   "cat": "Cigarrillos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 485,
+   "d": "RED POINT ON X20 (MENTOLADO)",
+   "p": 18662.4,
+   "b": null,
+   "cat": "Cigarrillos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 878,
+   "d": "RED POINT SIX X20",
+   "p": 18662.4,
    "b": null,
    "cat": "Cigarrillos",
    "s": true,
@@ -4009,15 +4243,6 @@
   {
    "c": 479,
    "d": "KRACHITOS PAPAS CA X420GR",
-   "p": 7532.0,
-   "b": 7,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 480,
-   "d": "KRACHITOS PAPAS CT X420G",
    "p": 7532.0,
    "b": 7,
    "cat": "Snacks",
@@ -4205,6 +4430,15 @@
    "q": false
   },
   {
+   "c": 39,
+   "d": "CREMA LS COCINAR X200ML",
+   "p": 2259.8,
+   "b": 24,
+   "cat": "Cremas / mantecas",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 40,
    "d": "CREMA LS BATIR X330ML",
    "p": 3633.52,
@@ -4254,15 +4488,6 @@
    "d": "MANTECA SERENISIMA X100GRS",
    "p": 1847.9,
    "b": 20,
-   "cat": "Cremas / mantecas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 320,
-   "d": "RICOTA GARCIA X500G",
-   "p": 3680.11,
-   "b": null,
    "cat": "Cremas / mantecas",
    "s": true,
    "q": false
@@ -4451,15 +4676,6 @@
    "c": 499,
    "d": "ÑOQUIS DE PAPA DILEGNO X 800GR",
    "p": 3210.0,
-   "b": null,
-   "cat": "Frescos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 637,
-   "d": "TUBO ROTISERO X48 DOÑA GRINGA",
-   "p": 5390.0,
    "b": null,
    "cat": "Frescos",
    "s": true,
@@ -4729,7 +4945,7 @@
   {
    "c": 1065,
    "d": "FUSARELLO AL HUEVO N2",
-   "p": 1265.0,
+   "p": 1320.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -4738,7 +4954,7 @@
   {
    "c": 1066,
    "d": "FUSARELLO AL HUEVO N3",
-   "p": 1265.0,
+   "p": 1320.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -4747,7 +4963,7 @@
   {
    "c": 1068,
    "d": "FUSARELLO ESPINACA",
-   "p": 1265.0,
+   "p": 1320.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -4756,7 +4972,7 @@
   {
    "c": 1069,
    "d": "FUSARELLO MORRON",
-   "p": 1265.0,
+   "p": 1320.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -4765,7 +4981,7 @@
   {
    "c": 1080,
    "d": "FUSARELLO AL HUEVO N1",
-   "p": 1265.0,
+   "p": 1320.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
