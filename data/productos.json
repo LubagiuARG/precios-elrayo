@@ -1,5 +1,5 @@
 {
- "fecha": "4/12/2026",
+ "fecha": "5/12/2026",
  "productos": [
   {
    "c": 176,
@@ -130,7 +130,7 @@
   {
    "c": 95,
    "d": "PANCETA AHUMADA C/ CUERO BIERZO X KG",
-   "p": 18141.79,
+   "p": 19048.88,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -139,7 +139,7 @@
   {
    "c": 96,
    "d": "BONDIOLA BIERZO X KG",
-   "p": 21317.02,
+   "p": 22382.87,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -166,7 +166,7 @@
   {
    "c": 104,
    "d": "SALCHICHON PRIMAVERA BIERZO",
-   "p": 4747.59,
+   "p": 4984.97,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -175,7 +175,7 @@
   {
    "c": 105,
    "d": "SALAME MILAN BIERZO",
-   "p": 14152.15,
+   "p": 14859.76,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -211,7 +211,7 @@
   {
    "c": 111,
    "d": "QUESO DE CERDO BIERZO",
-   "p": 4859.66,
+   "p": 5102.64,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -220,7 +220,7 @@
   {
    "c": 117,
    "d": "SALAMIN PICADO FINO BIERZO",
-   "p": 17563.82,
+   "p": 18442.01,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -229,7 +229,7 @@
   {
    "c": 118,
    "d": "BOCHITA MORTADELA BIERZO",
-   "p": 8481.34,
+   "p": 8905.41,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -265,7 +265,7 @@
   {
    "c": 124,
    "d": "PALETA DE CERDO C/GRASITA BIERZO",
-   "p": 9793.3,
+   "p": 10282.97,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -283,7 +283,7 @@
   {
    "c": 128,
    "d": "MORTADELA BOCHA BIERZO",
-   "p": 7957.7,
+   "p": 8355.59,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -328,7 +328,7 @@
   {
    "c": 488,
    "d": "FIAMBRE PARA EMPAREDADOS BIERZO",
-   "p": 5502.53,
+   "p": 5777.66,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -364,7 +364,7 @@
   {
    "c": 520,
    "d": "FIAMBRE COCIDO PATA DE CERDO BIERZO",
-   "p": 10748.12,
+   "p": 11285.53,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -373,7 +373,7 @@
   {
    "c": 525,
    "d": "LONGANIZA BASTON BIERZO",
-   "p": 18458.09,
+   "p": 19380.99,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -382,7 +382,7 @@
   {
    "c": 660,
    "d": "SALAME MILAN 1154",
-   "p": 11214.93,
+   "p": 11775.68,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -391,7 +391,7 @@
   {
    "c": 819,
    "d": "LOMO DE CERDO AHUMADO BIERZO",
-   "p": 13048.53,
+   "p": 13700.96,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -400,7 +400,7 @@
   {
    "c": 904,
    "d": "BOCHITA PRIMAVERA BIERZO",
-   "p": 5852.19,
+   "p": 6144.8,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -616,15 +616,6 @@
   {
    "c": 386,
    "d": "GALLE PITUSAS LIMON X160G",
-   "p": 849.74,
-   "b": 30,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 546,
-   "d": "GALLE PITUSAS MOUSE X160GRS",
    "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
@@ -1032,15 +1023,6 @@
    "d": "BAGGIO X 200ML MANZANA",
    "p": 480.34,
    "b": 18,
-   "cat": "Jugos / aguas saborizadas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 977,
-   "d": "AGUA VILLA MANAOS BIDON X6LT",
-   "p": 1897.5,
-   "b": null,
    "cat": "Jugos / aguas saborizadas",
    "s": true,
    "q": false
@@ -1717,6 +1699,15 @@
    "p": 6534.26,
    "b": null,
    "cat": "Aperitivos / bebidas con alcohol",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 444,
+   "d": "PATY EXPRESS X4",
+   "p": 4156.9,
+   "b": 24,
+   "cat": "Congelados",
    "s": true,
    "q": false
   },
@@ -2666,6 +2657,15 @@
    "q": false
   },
   {
+   "c": 1305,
+   "d": "PAN LACTAL FAMILIAR SALVADO EL REMANZO",
+   "p": 1280.0,
+   "b": 10,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1306,
    "d": "PAN SEMILLADO CHICO EL REMANZO",
    "p": 1280.0,
@@ -3413,15 +3413,6 @@
    "q": false
   },
   {
-   "c": 1204,
-   "d": "BICARBONATO DE SODIO 50G AROMAS & SAB",
-   "p": 344.54,
-   "b": 50,
-   "cat": "Condimentos / saborizantes",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1205,
    "d": "POLVO P/ HORNEAR 50G AROMAS & SAB",
    "p": 450.8,
@@ -3660,6 +3651,15 @@
    "d": "MAYONESA HELLMANS X118GR CAJA X20",
    "p": 12029.0,
    "b": null,
+   "cat": "Aderezos / condimentos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 536,
+   "d": "VINAGRE MOLTO X1L",
+   "p": 1166.64,
+   "b": 12,
    "cat": "Aderezos / condimentos",
    "s": true,
    "q": false
@@ -3971,6 +3971,15 @@
    "q": false
   },
   {
+   "c": 12,
+   "d": "YOG LS FIRME X190G FRUTILLA",
+   "p": 1669.53,
+   "b": 20,
+   "cat": "Yogures",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 14,
    "d": "YOG LS FIRME X190G VAINILLA",
    "p": 1669.53,
@@ -4064,6 +4073,15 @@
    "c": 502,
    "d": "YOG LS CON ROCKLETS",
    "p": 2287.62,
+   "b": 20,
+   "cat": "Yogures",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 642,
+   "d": "YOG LS BEBIBLE X900 VAINILLA",
+   "p": 2436.0,
    "b": 20,
    "cat": "Yogures",
    "s": true,
@@ -4304,15 +4322,6 @@
    "q": false
   },
   {
-   "c": 896,
-   "d": "PAPAS CORTE CLASICO NIKITOS X450GR",
-   "p": 4272.08,
-   "b": 7,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 918,
    "d": "MANI VAINA EL BUHO X1K",
    "p": 6578.0,
@@ -4511,15 +4520,6 @@
    "q": false
   },
   {
-   "c": 1228,
-   "d": "CREMA DE LECHE CREMIGAL 190G",
-   "p": 1725.65,
-   "b": 20,
-   "cat": "Cremas / mantecas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 218,
    "d": "DULCE DE MEMBRILLO CAYFAR LATA X 5KG",
    "p": 14330.8,
@@ -4578,6 +4578,15 @@
    "d": "ARVEJAS MOLTO X 340G",
    "p": 650.0,
    "b": 24,
+   "cat": "Conservas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 717,
+   "d": "DURAZNO EN MITADES MOLTO X 820GR",
+   "p": 3300.0,
+   "b": 12,
    "cat": "Conservas",
    "s": true,
    "q": false
@@ -4676,6 +4685,15 @@
    "c": 499,
    "d": "ÑOQUIS DE PAPA DILEGNO X 800GR",
    "p": 3210.0,
+   "b": null,
+   "cat": "Frescos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 637,
+   "d": "TUBO ROTISERO X48 DOÑA GRINGA",
+   "p": 5390.0,
    "b": null,
    "cat": "Frescos",
    "s": true,
