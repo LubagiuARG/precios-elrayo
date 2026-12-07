@@ -400,7 +400,7 @@
   {
    "c": 970,
    "d": "JAMON COCIDO DON ANTONINO",
-   "p": 6221.85,
+   "p": 6532.94,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -409,7 +409,7 @@
   {
    "c": 972,
    "d": "JAMON COSENZA",
-   "p": 5659.78,
+   "p": 5942.77,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -418,7 +418,7 @@
   {
    "c": 973,
    "d": "PALETA DE CERDO CABAÑA DON TOMAS",
-   "p": 3654.0,
+   "p": 3836.7,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -997,15 +997,6 @@
    "p": 480.34,
    "b": 18,
    "cat": "Jugos / aguas saborizadas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 343,
-   "d": "LYSOFORM AEROSOL ORIGINAL 285ML",
-   "p": 4000.0,
-   "b": null,
-   "cat": "Limpieza",
    "s": true,
    "q": false
   },
