@@ -1,5 +1,5 @@
 {
- "fecha": "5/12/2026",
+ "fecha": "7/12/2026",
  "productos": [
   {
    "c": 176,
@@ -256,7 +256,7 @@
   {
    "c": 123,
    "d": "JAMON NATURAL",
-   "p": 9273.69,
+   "p": 9350.0,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -356,15 +356,6 @@
    "c": 510,
    "d": "PALETA DE CERDO 4 CONDES",
    "p": 7039.46,
-   "b": null,
-   "cat": "Fiambres / quesos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 520,
-   "d": "FIAMBRE COCIDO PATA DE CERDO BIERZO",
-   "p": 11285.53,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -605,15 +596,6 @@
    "q": false
   },
   {
-   "c": 374,
-   "d": "GALLE PITUSAS MERENGUE X120G",
-   "p": 849.74,
-   "b": 30,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 386,
    "d": "GALLE PITUSAS LIMON X160G",
    "p": 849.74,
@@ -663,15 +645,6 @@
    "d": "GALLE PARNOR BARRIT MEMBRILLO X160G",
    "p": 792.85,
    "b": 30,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 720,
-   "d": "CHOCOLINAS X250G",
-   "p": 2194.68,
-   "b": 25,
    "cat": "Galletitas",
    "s": true,
    "q": false
@@ -1426,7 +1399,7 @@
   {
    "c": 260,
    "d": "VINO VIÑAS DE BALBO TINTO 6X1.125ML",
-   "p": 13200.0,
+   "p": 13800.0,
    "b": null,
    "cat": "Vinos",
    "s": true,
@@ -2693,6 +2666,15 @@
    "q": false
   },
   {
+   "c": 1310,
+   "d": "PAN DE PANCHO CORTO EL REMANZO",
+   "p": 850.0,
+   "b": 16,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1311,
    "d": "PAN DE HAMBURGUESA EL REMANZO",
    "p": 810.0,
@@ -3809,15 +3791,6 @@
    "q": false
   },
   {
-   "c": 1147,
-   "d": "UNTABLE TREMBLAY CHEDDAR X180G",
-   "p": 1802.79,
-   "b": 12,
-   "cat": "Quesos untables",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 27,
    "d": "LECHE LS SACHET N1 X 1 L.",
    "p": 1767.39,
@@ -3865,7 +3838,7 @@
   {
    "c": 156,
    "d": "LECHE LS BOTELLA DESCREM N1 X1L",
-   "p": 1790.0,
+   "p": 2042.46,
    "b": 6,
    "cat": "Leches",
    "s": true,
