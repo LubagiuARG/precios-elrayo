@@ -1,5 +1,5 @@
 {
- "fecha": "7/12/2026",
+ "fecha": "8/12/2026",
  "productos": [
   {
    "c": 176,
@@ -148,7 +148,7 @@
   {
    "c": 99,
    "d": "PALETA DE CERDO ORFEBRE",
-   "p": 4392.75,
+   "p": 4627.03,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -337,7 +337,7 @@
   {
    "c": 492,
    "d": "JAMON 4 CONDES",
-   "p": 7262.65,
+   "p": 7262.64,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -356,6 +356,15 @@
    "c": 510,
    "d": "PALETA DE CERDO 4 CONDES",
    "p": 7039.46,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 520,
+   "d": "FIAMBRE PATA DE CERDO BIERZO",
+   "p": 11285.53,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -542,11 +551,38 @@
    "q": false
   },
   {
+   "c": 1249,
+   "d": "BARRA TYBO SANCARLINA",
+   "p": 8195.0,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1283,
    "d": "MORTADELA BOCHA RED 4 CONDE",
    "p": 5577.91,
    "b": null,
    "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 194,
+   "d": "BIZCOCHOS DON SATUR X200GRS",
+   "p": 1001.0,
+   "b": 30,
+   "cat": "Galletitas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 195,
+   "d": "AGRIDULCES DON SATUR X200GR",
+   "p": 1001.0,
+   "b": 30,
+   "cat": "Galletitas",
    "s": true,
    "q": false
   },
@@ -758,15 +794,6 @@
    "q": false
   },
   {
-   "c": 1133,
-   "d": "GALL TOCOÑATO PEPAS X1KG",
-   "p": 2450.0,
-   "b": 5,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1134,
    "d": "GALL TOCOÑATO PEPAS X400GR",
    "p": 1060.0,
@@ -960,15 +987,6 @@
    "d": "BAGGIO X 200ML MULTIFRUTA",
    "p": 480.34,
    "b": 18,
-   "cat": "Jugos / aguas saborizadas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 673,
-   "d": "AGUA VILLA MANAOS X600ML X12",
-   "p": 4537.5,
-   "b": null,
    "cat": "Jugos / aguas saborizadas",
    "s": true,
    "q": false
@@ -1685,15 +1703,6 @@
    "q": false
   },
   {
-   "c": 568,
-   "d": "CAJA DE HAMBURGUESAS KANDY X 40 X 110GR.",
-   "p": 20210.25,
-   "b": null,
-   "cat": "Congelados",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 57,
    "d": "DULCE DE LECHE LS CLASICO X400G",
    "p": 2717.39,
@@ -2180,9 +2189,9 @@
    "q": false
   },
   {
-   "c": 11,
-   "d": "FLAN CREMIGAL X120G",
-   "p": 573.16,
+   "c": 619,
+   "d": "POSTRE CREMIGAL CHOCOLATE",
+   "p": 590.0,
    "b": 40,
    "cat": "Cremigal",
    "s": true,
@@ -2194,6 +2203,15 @@
    "p": 590.0,
    "b": 40,
    "cat": "Cremigal",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 261,
+   "d": "COCA COLA 2.5L PACK X6",
+   "p": 28175.0,
+   "b": null,
+   "cat": "Línea Coca-Cola",
    "s": true,
    "q": false
   },
@@ -2959,15 +2977,6 @@
    "p": 700.0,
    "b": 10,
    "cat": "Infusiones",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 64,
-   "d": "CALDOS DE GALLINA \"MOLTO\" X12CUBOS",
-   "p": 1154.99,
-   "b": null,
-   "cat": "Condimentos / saborizantes",
    "s": true,
    "q": false
   },
@@ -3971,6 +3980,15 @@
    "q": false
   },
   {
+   "c": 29,
+   "d": "YOGUR BEBIBLE CREMIGAL VAINILLA X 900CC.",
+   "p": 1278.15,
+   "b": null,
+   "cat": "Yogures",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 30,
    "d": "YOGUR BEBIBLE CREMIGAL FRUTILLA X 900CC.",
    "p": 1278.15,
@@ -4037,15 +4055,6 @@
    "c": 502,
    "d": "YOG LS CON ROCKLETS",
    "p": 2287.62,
-   "b": 20,
-   "cat": "Yogures",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 642,
-   "d": "YOG LS BEBIBLE X900 VAINILLA",
-   "p": 2436.0,
    "b": 20,
    "cat": "Yogures",
    "s": true,
@@ -4484,6 +4493,15 @@
    "q": false
   },
   {
+   "c": 1228,
+   "d": "CREMA DE LECHE CREMIGAL 190G",
+   "p": 1725.65,
+   "b": 20,
+   "cat": "Cremas / mantecas",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 218,
    "d": "DULCE DE MEMBRILLO CAYFAR LATA X 5KG",
    "p": 14330.8,
@@ -4848,15 +4866,6 @@
    "d": "SOL PAMPEANO DEDALITOS X 500G",
    "p": 772.2,
    "b": 15,
-   "cat": "Fideos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 538,
-   "d": "SOL PAMPEANO FORATTI",
-   "p": 803.33,
-   "b": 20,
    "cat": "Fideos",
    "s": true,
    "q": false
