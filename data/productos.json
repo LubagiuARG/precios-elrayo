@@ -1,5 +1,5 @@
 {
- "fecha": "8/12/2026",
+ "fecha": "9/12/2026",
  "productos": [
   {
    "c": 176,
@@ -563,6 +563,42 @@
    "c": 1283,
    "d": "MORTADELA BOCHA RED 4 CONDE",
    "p": 5577.91,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1325,
+   "d": "SALAME MILAN 66",
+   "p": 8398.88,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1326,
+   "d": "SALAME MILAN LARIO",
+   "p": 12629.23,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1327,
+   "d": "PARTA DE CERDO OVAL MINI LARIO",
+   "p": 7474.86,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1328,
+   "d": "JAMON COCIDO MINI LARIO",
+   "p": 9409.1,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -1523,6 +1559,15 @@
    "q": false
   },
   {
+   "c": 10,
+   "d": "GIN GORDONS LONDON PINK 700CC",
+   "p": 11700.0,
+   "b": null,
+   "cat": "Aperitivos / bebidas con alcohol",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 142,
    "d": "FEDERICO DE ALVEAR EXTRA DULCE X6",
    "p": 20100.18,
@@ -1715,15 +1760,6 @@
    "c": 58,
    "d": "DULCE DE LECHE LS COLONIALX400G",
    "p": 3012.43,
-   "b": null,
-   "cat": "Mastellone",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 130,
-   "d": "DULCE DE LECHE LS REPOSTERO X400G",
-   "p": 3539.76,
    "b": null,
    "cat": "Mastellone",
    "s": true,
@@ -1973,6 +2009,15 @@
    "q": false
   },
   {
+   "c": 198,
+   "d": "ALFAJOR GUAYMALLEN BLANCO X40U",
+   "p": 9500.0,
+   "b": null,
+   "cat": "Alfajores",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 797,
    "d": "ALFAJOR GUAYMALLEN FRUTA X40U",
    "p": 9500.0,
@@ -2009,10 +2054,28 @@
    "q": false
   },
   {
+   "c": 1231,
+   "d": "ALFAJOR RASTA NEGRO",
+   "p": 1022.21,
+   "b": 18,
+   "cat": "Alfajores",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1232,
    "d": "ALFAJOR RASTA BLANCO",
-   "p": 950.0,
+   "p": 1022.21,
    "b": 18,
+   "cat": "Alfajores",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1233,
+   "d": "ALFAJOR RASTA TRICOLOR",
+   "p": 1437.42,
+   "b": 14,
    "cat": "Alfajores",
    "s": true,
    "q": false
@@ -2029,8 +2092,17 @@
   {
    "c": 1235,
    "d": "ALFAJOR RASTA MINI X6 BLANCO",
-   "p": 3100.0,
+   "p": 3641.56,
    "b": 6,
+   "cat": "Alfajores",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1324,
+   "d": "ALFAJOR RASTA COSQUIN ROCK",
+   "p": 1038.12,
+   "b": 12,
    "cat": "Alfajores",
    "s": true,
    "q": false
@@ -2657,15 +2729,6 @@
    "q": false
   },
   {
-   "c": 1307,
-   "d": "PAN LACTAL BLANCO CHICO EL REMANZO",
-   "p": 1090.0,
-   "b": 15,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1309,
    "d": "PAN DE CAMPO CHICO EL REMANZO",
    "p": 1090.0,
@@ -2724,15 +2787,6 @@
    "d": "PAN DE PANCHO LARGO EL REMANZO",
    "p": 1008.0,
    "b": 10,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1316,
-   "d": "PAN HAMBURGUESA GRANDE EL REMANZO",
-   "p": 990.0,
-   "b": 15,
    "cat": "Panificados",
    "s": true,
    "q": false
