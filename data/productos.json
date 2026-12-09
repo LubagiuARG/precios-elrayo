@@ -1739,15 +1739,6 @@
    "q": false
   },
   {
-   "c": 563,
-   "d": "HAMBURGUESA WHIM ROJO X 4",
-   "p": 2809.91,
-   "b": 12,
-   "cat": "Congelados",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 57,
    "d": "DULCE DE LECHE LS CLASICO X400G",
    "p": 2717.39,
@@ -2733,15 +2724,6 @@
    "d": "PAN DE CAMPO CHICO EL REMANZO",
    "p": 1090.0,
    "b": 15,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1310,
-   "d": "PAN DE PANCHO CORTO EL REMANZO",
-   "p": 850.0,
-   "b": 16,
    "cat": "Panificados",
    "s": true,
    "q": false
@@ -4225,7 +4207,7 @@
   {
    "c": 162,
    "d": "KRACHITOS JAMON X300G",
-   "p": 5148.78,
+   "p": 5655.42,
    "b": 10,
    "cat": "Snacks",
    "s": true,
@@ -4295,9 +4277,18 @@
    "q": false
   },
   {
+   "c": 480,
+   "d": "KRACHITOS PAPAS CT X420G",
+   "p": 7532.0,
+   "b": 7,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 481,
    "d": "KRACHITOS PAPA CHEDDAR X330GR",
-   "p": 5501.18,
+   "p": 5655.42,
    "b": 10,
    "cat": "Snacks",
    "s": true,
@@ -4322,6 +4313,24 @@
    "q": false
   },
   {
+   "c": 616,
+   "d": "KRACHITOS CHIZITOS 60GR.",
+   "p": 1050.72,
+   "b": 24,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 617,
+   "d": "KRACHITOS PAPAS C AMERI X50G",
+   "p": 1205.28,
+   "b": 24,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 618,
    "d": "KRACHITOS PAPAS C TRADI X50G",
    "p": 1205.28,
@@ -4333,7 +4342,7 @@
   {
    "c": 755,
    "d": "KRACHITOS PALITOS SALADOS 70G",
-   "p": 930.96,
+   "p": 957.07,
    "b": 24,
    "cat": "Snacks",
    "s": true,
@@ -4342,7 +4351,7 @@
   {
    "c": 756,
    "d": "KRACHITOS CHEDDAR X55GRS",
-   "p": 1172.46,
+   "p": 1205.34,
    "b": 24,
    "cat": "Snacks",
    "s": true,
@@ -4387,7 +4396,7 @@
   {
    "c": 1109,
    "d": "KRACHITOS PAPAS C AMERI 275G",
-   "p": 4438.16,
+   "p": 4852.23,
    "b": 10,
    "cat": "Snacks",
    "s": true,
@@ -4396,7 +4405,7 @@
   {
    "c": 1111,
    "d": "KRACHITOS PAPAS PAY X150G",
-   "p": 2495.17,
+   "p": 2565.12,
    "b": 24,
    "cat": "Snacks",
    "s": true,
@@ -4407,6 +4416,15 @@
    "d": "KRACHITOS MANI PELADO SALADO X280G",
    "p": 4327.07,
    "b": 15,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1137,
+   "d": "KRACHITOS PAPAS CT X275G",
+   "p": 4852.23,
+   "b": 10,
    "cat": "Snacks",
    "s": true,
    "q": false
