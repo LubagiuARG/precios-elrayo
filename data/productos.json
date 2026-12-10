@@ -1,5 +1,5 @@
 {
- "fecha": "9/12/2026",
+ "fecha": "10/12/2026",
  "productos": [
   {
    "c": 176,
@@ -58,7 +58,7 @@
   {
    "c": 1162,
    "d": "CERVEZA BRAHMA CAJON BOTELLA 1 L",
-   "p": 35000.0,
+   "p": 34000.0,
    "b": null,
    "cat": "Cervezas",
    "s": true,
@@ -461,6 +461,15 @@
    "q": false
   },
   {
+   "c": 1034,
+   "d": "CREMOSO LAS VARAS",
+   "p": 7400.0,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1057,
    "d": "PATEGRAS LAS TRES R",
    "p": 10340.0,
@@ -542,6 +551,15 @@
    "q": false
   },
   {
+   "c": 1223,
+   "d": "SARDO LAS VARAS",
+   "p": 9460.0,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1225,
    "d": "CREMOSO SANCARLINA",
    "p": 6200.0,
@@ -571,7 +589,7 @@
   {
    "c": 1325,
    "d": "SALAME MILAN 66",
-   "p": 8998.8,
+   "p": 8950.0,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -623,6 +641,15 @@
    "q": false
   },
   {
+   "c": 227,
+   "d": "GALLE PITUSAS BLACK X130G",
+   "p": 820.0,
+   "b": 30,
+   "cat": "Galletitas",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 291,
    "d": "PEPAS TRIO X500GRS",
    "p": 1692.8,
@@ -652,7 +679,7 @@
   {
    "c": 369,
    "d": "GALLE PITUSAS VAINILLA X160G",
-   "p": 849.74,
+   "p": 820.0,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -661,7 +688,34 @@
   {
    "c": 370,
    "d": "GALLE PITUSAS JALEA FRAMB X140G",
-   "p": 849.74,
+   "p": 820.0,
+   "b": 30,
+   "cat": "Galletitas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 372,
+   "d": "GALLE PITUSAS FRUTILLA X160G",
+   "p": 820.0,
+   "b": 30,
+   "cat": "Galletitas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 373,
+   "d": "GALLE PITUSAS CHOCOLATE X160G",
+   "p": 820.0,
+   "b": 30,
+   "cat": "Galletitas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 374,
+   "d": "GALLE PITUSAS MERENGUE X120G",
+   "p": 820.0,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -670,7 +724,25 @@
   {
    "c": 386,
    "d": "GALLE PITUSAS LIMON X160G",
-   "p": 849.74,
+   "p": 820.0,
+   "b": 30,
+   "cat": "Galletitas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 546,
+   "d": "GALLE PITUSAS MOUSE X160GRS",
+   "p": 820.0,
+   "b": 30,
+   "cat": "Galletitas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 552,
+   "d": "GALLE PARNOR MOROCHITAS X140G",
+   "p": 792.85,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -679,6 +751,15 @@
   {
    "c": 553,
    "d": "GALLE PARNOR PEPITAS X160G",
+   "p": 792.85,
+   "b": 30,
+   "cat": "Galletitas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 555,
+   "d": "GALLE PARNOR MANTECADAS X170G",
    "p": 792.85,
    "b": 30,
    "cat": "Galletitas",
@@ -722,9 +803,18 @@
    "q": false
   },
   {
+   "c": 560,
+   "d": "GALLE PARNOR SUAVECITAS X140G",
+   "p": 792.85,
+   "b": 30,
+   "cat": "Galletitas",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 749,
    "d": "GALLE PARNOR MINI CHIPS X120G",
-   "p": 849.74,
+   "p": 820.0,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -823,7 +913,7 @@
   {
    "c": 1086,
    "d": "GALLE PARNOR MINI CHIPS BLACK X120G",
-   "p": 849.74,
+   "p": 820.0,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -1451,6 +1541,15 @@
    "q": false
   },
   {
+   "c": 575,
+   "d": "VINO COSECHA TARDIA BLANCO DULCE X6",
+   "p": 24000.0,
+   "b": null,
+   "cat": "Vinos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 580,
    "d": "VINO FAMILIA GASCON MALBEC X6",
    "p": 26400.0,
@@ -1462,7 +1561,7 @@
   {
    "c": 581,
    "d": "VINO ALMA MORA MALBEC X6",
-   "p": 25999.99,
+   "p": 26730.0,
    "b": null,
    "cat": "Vinos",
    "s": true,
@@ -1651,7 +1750,7 @@
   {
    "c": 901,
    "d": "PETACAS CRIADORES WHISKY X12",
-   "p": 22440.0,
+   "p": 22440.1,
    "b": null,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
@@ -1734,6 +1833,15 @@
    "d": "PATY EXPRESS X4",
    "p": 4156.9,
    "b": 24,
+   "cat": "Congelados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 563,
+   "d": "HAMBURGUESA WHIM ROJO X 4",
+   "p": 2809.91,
+   "b": 12,
    "cat": "Congelados",
    "s": true,
    "q": false
@@ -2306,15 +2414,6 @@
    "q": false
   },
   {
-   "c": 807,
-   "d": "MANAOS POMELO BLANCO X2.25 X6",
-   "p": 8350.0,
-   "b": null,
-   "cat": "Manaos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 816,
    "d": "MANAOS LIMA LIMON 2.25 X6",
    "p": 8350.0,
@@ -2327,15 +2426,6 @@
    "c": 854,
    "d": "SODA MANAOS X6",
    "p": 7830.0,
-   "b": null,
-   "cat": "Manaos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 861,
-   "d": "MANAOS MANZANA 2.25 X6",
-   "p": 8350.0,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2398,7 +2488,7 @@
   {
    "c": 184,
    "d": "HARINA BURZACO 000 X1KG",
-   "p": 710.0,
+   "p": 690.0,
    "b": 10,
    "cat": "Harinas",
    "s": true,
@@ -2416,7 +2506,7 @@
   {
    "c": 477,
    "d": "HARINA BURZACO 0000 1KG",
-   "p": 836.52,
+   "p": 790.0,
    "b": 10,
    "cat": "Harinas",
    "s": true,
@@ -2515,7 +2605,7 @@
   {
    "c": 645,
    "d": "ACEITE GIRASOL FINCA EL LAZO X850ML",
-   "p": 1999.99,
+   "p": 1870.0,
    "b": 12,
    "cat": "Aceites",
    "s": true,
@@ -2560,7 +2650,7 @@
   {
    "c": 647,
    "d": "AZUCAR FINCA EL LAZO",
-   "p": 929.99,
+   "p": 899.99,
    "b": 10,
    "cat": "Azúcar / endulzantes",
    "s": true,
@@ -2568,7 +2658,7 @@
   },
   {
    "c": 965,
-   "d": "AZUCAR CAMPECHANA X1KG",
+   "d": "AZUCAR LA CAMPECHANA X1KG",
    "p": 956.36,
    "b": 10,
    "cat": "Azúcar / endulzantes",
@@ -3827,15 +3917,6 @@
    "q": false
   },
   {
-   "c": 27,
-   "d": "LECHE LS SACHET N1 X 1 L.",
-   "p": 1767.39,
-   "b": null,
-   "cat": "Leches",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 28,
    "d": "LECHE ARMONIA ENTERA 1L",
    "p": 1667.14,
@@ -3973,8 +4054,17 @@
   {
    "c": 1261,
    "d": "LECHE LA CAMPECHANA",
-   "p": 1399.99,
+   "p": 1350.0,
    "b": 8,
+   "cat": "Leches",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1331,
+   "d": "CHOCOLATADA BAGGIO SHAKE 1LT",
+   "p": 1400.0,
+   "b": 12,
    "cat": "Leches",
    "s": true,
    "q": false
@@ -4422,7 +4512,7 @@
   },
   {
    "c": 1137,
-   "d": "KRACHITOS PAPAS CT X275G",
+   "d": "KRACHITOS PAPAS C TRAD 275G",
    "p": 4852.23,
    "b": 10,
    "cat": "Snacks",
@@ -4612,7 +4702,7 @@
   {
    "c": 214,
    "d": "PURE DE TOMATE LA HUERTA X530G",
-   "p": 770.0,
+   "p": 798.34,
    "b": 12,
    "cat": "Conservas",
    "s": true,
@@ -4666,7 +4756,25 @@
   {
    "c": 1007,
    "d": "LENTEJA SABORES DEL VALLE 340G",
-   "p": 650.0,
+   "p": 499.99,
+   "b": 12,
+   "cat": "Conservas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1329,
+   "d": "TOMATE TRITURADO LA CAMPECHANA X950GR",
+   "p": 1600.0,
+   "b": 8,
+   "cat": "Conservas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1330,
+   "d": "PURE DE TOMATE LA CAMPECHANA X520GR",
+   "p": 620.0,
    "b": 12,
    "cat": "Conservas",
    "s": true,
@@ -4783,7 +4891,7 @@
   {
    "c": 251,
    "d": "SPEED XL X12",
-   "p": 25885.44,
+   "p": 23400.0,
    "b": null,
    "cat": "Bebidas energizantes",
    "s": true,
@@ -4792,7 +4900,7 @@
   {
    "c": 1253,
    "d": "SPEED XL ZERO X12",
-   "p": 25885.44,
+   "p": 23400.0,
    "b": null,
    "cat": "Bebidas energizantes",
    "s": true,
@@ -4801,7 +4909,7 @@
   {
    "c": 1275,
    "d": "SPEED XL TROPICAL X6",
-   "p": 12950.0,
+   "p": 11700.0,
    "b": null,
    "cat": "Bebidas energizantes",
    "s": true,
@@ -4864,7 +4972,7 @@
   {
    "c": 312,
    "d": "MONTE LIRIO AL HUEVO N4 NIDO",
-   "p": 1926.4,
+   "p": 1850.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -4873,7 +4981,7 @@
   {
    "c": 313,
    "d": "MONTE LIRIO AL HUEVO N3 NIDO",
-   "p": 1926.4,
+   "p": 1850.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -4954,7 +5062,7 @@
   {
    "c": 639,
    "d": "MONTE LIRIO AL HUEVO N1 NIDO",
-   "p": 1926.4,
+   "p": 1850.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -4963,7 +5071,7 @@
   {
    "c": 640,
    "d": "MONTE LIRIO ESPINACA N2 NIDO",
-   "p": 1926.4,
+   "p": 1850.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -4972,7 +5080,7 @@
   {
    "c": 733,
    "d": "MONTE LIRIO AL HUEVO N2 NIDO",
-   "p": 1926.4,
+   "p": 1850.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -4999,7 +5107,7 @@
   {
    "c": 1045,
    "d": "MONTE LIRIO DOBLADITOS N2",
-   "p": 1926.4,
+   "p": 1850.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5053,7 +5161,7 @@
   {
    "c": 1103,
    "d": "MONTE LIRIO CABELLO DE ANGEL",
-   "p": 1926.4,
+   "p": 1850.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
