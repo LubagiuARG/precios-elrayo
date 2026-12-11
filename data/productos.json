@@ -47,18 +47,9 @@
    "q": false
   },
   {
-   "c": 574,
-   "d": "CERVEZA 361 PACK X6 X1L",
-   "p": 9657.25,
-   "b": null,
-   "cat": "Cervezas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1162,
    "d": "CERVEZA BRAHMA CAJON BOTELLA 1 L",
-   "p": 34000.0,
+   "p": 35000.0,
    "b": null,
    "cat": "Cervezas",
    "s": true,
@@ -158,15 +149,6 @@
    "c": 103,
    "d": "BARRA DAMBO PUNTA DE AGUA",
    "p": 11063.25,
-   "b": null,
-   "cat": "Fiambres / quesos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 104,
-   "d": "SALCHICHON PRIMAVERA BIERZO",
-   "p": 4984.97,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -542,15 +524,6 @@
    "q": false
   },
   {
-   "c": 1148,
-   "d": "CREMOSO PILAR DEL NORTE",
-   "p": 6300.0,
-   "b": null,
-   "cat": "Fiambres / quesos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1223,
    "d": "SARDO LAS VARAS",
    "p": 9460.0,
@@ -589,7 +562,7 @@
   {
    "c": 1325,
    "d": "SALAME MILAN 66",
-   "p": 8950.0,
+   "p": 8998.8,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -643,7 +616,7 @@
   {
    "c": 227,
    "d": "GALLE PITUSAS BLACK X130G",
-   "p": 820.0,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -679,7 +652,7 @@
   {
    "c": 369,
    "d": "GALLE PITUSAS VAINILLA X160G",
-   "p": 820.0,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -688,7 +661,7 @@
   {
    "c": 370,
    "d": "GALLE PITUSAS JALEA FRAMB X140G",
-   "p": 820.0,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -697,7 +670,7 @@
   {
    "c": 372,
    "d": "GALLE PITUSAS FRUTILLA X160G",
-   "p": 820.0,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -706,7 +679,7 @@
   {
    "c": 373,
    "d": "GALLE PITUSAS CHOCOLATE X160G",
-   "p": 820.0,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -715,7 +688,7 @@
   {
    "c": 374,
    "d": "GALLE PITUSAS MERENGUE X120G",
-   "p": 820.0,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -724,7 +697,7 @@
   {
    "c": 386,
    "d": "GALLE PITUSAS LIMON X160G",
-   "p": 820.0,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -733,7 +706,7 @@
   {
    "c": 546,
    "d": "GALLE PITUSAS MOUSE X160GRS",
-   "p": 820.0,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -814,7 +787,7 @@
   {
    "c": 749,
    "d": "GALLE PARNOR MINI CHIPS X120G",
-   "p": 820.0,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -906,15 +879,6 @@
    "d": "BIZCOCHOS 9 DE ORO AZUCARADOS X210G",
    "p": 996.3,
    "b": 28,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1086,
-   "d": "GALLE PARNOR MINI CHIPS BLACK X120G",
-   "p": 820.0,
-   "b": 30,
    "cat": "Galletitas",
    "s": true,
    "q": false
@@ -1723,7 +1687,7 @@
   {
    "c": 726,
    "d": "VODKA SKYY COSMIC X750 ML",
-   "p": 9000.0,
+   "p": 8749.9,
    "b": null,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
@@ -1842,6 +1806,15 @@
    "d": "HAMBURGUESA WHIM ROJO X 4",
    "p": 2809.91,
    "b": 12,
+   "cat": "Congelados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 568,
+   "d": "CAJA DE HAMBURGUESAS KANDY X 40 X 110GR.",
+   "p": 20210.25,
+   "b": null,
    "cat": "Congelados",
    "s": true,
    "q": false
@@ -2396,15 +2369,6 @@
    "q": false
   },
   {
-   "c": 483,
-   "d": "MANAOS COLA 2.25 X6",
-   "p": 8350.0,
-   "b": null,
-   "cat": "Manaos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 806,
    "d": "MANAOS NARANJA X2.25 X6",
    "p": 8350.0,
@@ -2488,7 +2452,7 @@
   {
    "c": 184,
    "d": "HARINA BURZACO 000 X1KG",
-   "p": 690.0,
+   "p": 710.0,
    "b": 10,
    "cat": "Harinas",
    "s": true,
@@ -2506,7 +2470,7 @@
   {
    "c": 477,
    "d": "HARINA BURZACO 0000 1KG",
-   "p": 790.0,
+   "p": 836.52,
    "b": 10,
    "cat": "Harinas",
    "s": true,
@@ -2605,7 +2569,7 @@
   {
    "c": 645,
    "d": "ACEITE GIRASOL FINCA EL LAZO X850ML",
-   "p": 1870.0,
+   "p": 1999.99,
    "b": 12,
    "cat": "Aceites",
    "s": true,
@@ -2650,7 +2614,7 @@
   {
    "c": 647,
    "d": "AZUCAR FINCA EL LAZO",
-   "p": 899.99,
+   "p": 929.99,
    "b": 10,
    "cat": "Azúcar / endulzantes",
    "s": true,
@@ -3971,15 +3935,6 @@
    "q": false
   },
   {
-   "c": 465,
-   "d": "LECHE LS SACHET N3 X 1 L.",
-   "p": 1767.39,
-   "b": null,
-   "cat": "Leches",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 584,
    "d": "LECHE LS BOTELLA PROTEIN",
    "p": 2121.15,
@@ -4063,8 +4018,8 @@
   {
    "c": 1331,
    "d": "CHOCOLATADA BAGGIO SHAKE 1LT",
-   "p": 1400.0,
-   "b": 12,
+   "p": 2100.0,
+   "b": 8,
    "cat": "Leches",
    "s": true,
    "q": false
@@ -4136,15 +4091,6 @@
    "c": 471,
    "d": "YOG LS CON CEREAL CLASICO",
    "p": 1961.76,
-   "b": 20,
-   "cat": "Yogures",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 473,
-   "d": "YOGURT C/CEREAL VAINILLA CREMIGAL",
-   "p": 967.36,
    "b": 20,
    "cat": "Yogures",
    "s": true,
@@ -4756,7 +4702,7 @@
   {
    "c": 1007,
    "d": "LENTEJA SABORES DEL VALLE 340G",
-   "p": 499.99,
+   "p": 650.0,
    "b": 12,
    "cat": "Conservas",
    "s": true,
@@ -4765,7 +4711,7 @@
   {
    "c": 1329,
    "d": "TOMATE TRITURADO LA CAMPECHANA X950GR",
-   "p": 1600.0,
+   "p": 1650.0,
    "b": 8,
    "cat": "Conservas",
    "s": true,
@@ -4774,7 +4720,7 @@
   {
    "c": 1330,
    "d": "PURE DE TOMATE LA CAMPECHANA X520GR",
-   "p": 620.0,
+   "p": 645.77,
    "b": 12,
    "cat": "Conservas",
    "s": true,
@@ -4889,9 +4835,18 @@
    "q": false
   },
   {
+   "c": 1161,
+   "d": "TAPAS EMPANADA ROTISERA X12 DOÑA GRINGA",
+   "p": 1419.0,
+   "b": null,
+   "cat": "Frescos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 251,
    "d": "SPEED XL X12",
-   "p": 23400.0,
+   "p": 25200.0,
    "b": null,
    "cat": "Bebidas energizantes",
    "s": true,
@@ -4900,7 +4855,7 @@
   {
    "c": 1253,
    "d": "SPEED XL ZERO X12",
-   "p": 23400.0,
+   "p": 25200.0,
    "b": null,
    "cat": "Bebidas energizantes",
    "s": true,
@@ -4909,7 +4864,7 @@
   {
    "c": 1275,
    "d": "SPEED XL TROPICAL X6",
-   "p": 11700.0,
+   "p": 12596.0,
    "b": null,
    "cat": "Bebidas energizantes",
    "s": true,
@@ -4972,7 +4927,7 @@
   {
    "c": 312,
    "d": "MONTE LIRIO AL HUEVO N4 NIDO",
-   "p": 1850.0,
+   "p": 1926.4,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -4981,7 +4936,7 @@
   {
    "c": 313,
    "d": "MONTE LIRIO AL HUEVO N3 NIDO",
-   "p": 1850.0,
+   "p": 1926.4,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5062,7 +5017,7 @@
   {
    "c": 639,
    "d": "MONTE LIRIO AL HUEVO N1 NIDO",
-   "p": 1850.0,
+   "p": 1926.4,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5071,7 +5026,7 @@
   {
    "c": 640,
    "d": "MONTE LIRIO ESPINACA N2 NIDO",
-   "p": 1850.0,
+   "p": 1926.4,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5080,7 +5035,7 @@
   {
    "c": 733,
    "d": "MONTE LIRIO AL HUEVO N2 NIDO",
-   "p": 1850.0,
+   "p": 1926.4,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5107,7 +5062,7 @@
   {
    "c": 1045,
    "d": "MONTE LIRIO DOBLADITOS N2",
-   "p": 1850.0,
+   "p": 1926.4,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5161,7 +5116,7 @@
   {
    "c": 1103,
    "d": "MONTE LIRIO CABELLO DE ANGEL",
-   "p": 1850.0,
+   "p": 1926.4,
    "b": 10,
    "cat": "Fideos",
    "s": true,
