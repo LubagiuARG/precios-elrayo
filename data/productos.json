@@ -1,5 +1,5 @@
 {
- "fecha": "10/12/2026",
+ "fecha": "11/12/2026",
  "productos": [
   {
    "c": 176,
@@ -391,7 +391,7 @@
   {
    "c": 970,
    "d": "JAMON COCIDO DON ANTONINO",
-   "p": 6532.94,
+   "p": 6221.85,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -400,7 +400,7 @@
   {
    "c": 972,
    "d": "JAMON COSENZA",
-   "p": 5942.77,
+   "p": 5659.95,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -409,7 +409,7 @@
   {
    "c": 973,
    "d": "PALETA DE CERDO CABAÑA DON TOMAS",
-   "p": 3836.7,
+   "p": 3654.0,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -1795,7 +1795,7 @@
   {
    "c": 444,
    "d": "PATY EXPRESS X4",
-   "p": 4156.9,
+   "p": 4240.15,
    "b": 24,
    "cat": "Congelados",
    "s": true,
@@ -1820,6 +1820,24 @@
    "q": false
   },
   {
+   "c": 644,
+   "d": "PATY EXPRESS X2 FINITA",
+   "p": 1371.5,
+   "b": 48,
+   "cat": "Congelados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1149,
+   "d": "PATY CLASICO X2",
+   "p": 3213.41,
+   "b": 30,
+   "cat": "Congelados",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 57,
    "d": "DULCE DE LECHE LS CLASICO X400G",
    "p": 2717.39,
@@ -1832,6 +1850,15 @@
    "c": 58,
    "d": "DULCE DE LECHE LS COLONIALX400G",
    "p": 3012.43,
+   "b": null,
+   "cat": "Mastellone",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 130,
+   "d": "DULCE DE LECHE LS REPOSTERO X400G",
+   "p": 3539.76,
    "b": null,
    "cat": "Mastellone",
    "s": true,
@@ -2369,6 +2396,15 @@
    "q": false
   },
   {
+   "c": 483,
+   "d": "MANAOS COLA 2.25 X6",
+   "p": 8350.0,
+   "b": null,
+   "cat": "Manaos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 806,
    "d": "MANAOS NARANJA X2.25 X6",
    "p": 8350.0,
@@ -2567,15 +2603,6 @@
    "q": false
   },
   {
-   "c": 645,
-   "d": "ACEITE GIRASOL FINCA EL LAZO X850ML",
-   "p": 1999.99,
-   "b": 12,
-   "cat": "Aceites",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 648,
    "d": "ACEITE GIRASOL FINCA EL LAZO X 1.5L",
    "p": 3799.99,
@@ -2614,7 +2641,7 @@
   {
    "c": 647,
    "d": "AZUCAR FINCA EL LAZO",
-   "p": 929.99,
+   "p": 899.99,
    "b": 10,
    "cat": "Azúcar / endulzantes",
    "s": true,
@@ -3685,7 +3712,7 @@
   {
    "c": 223,
    "d": "MAYONESA NATURA X 125GRS CAJA X20",
-   "p": 12399.99,
+   "p": 12400.0,
    "b": null,
    "cat": "Aderezos / condimentos",
    "s": true,
@@ -3694,7 +3721,7 @@
   {
    "c": 393,
    "d": "MAYONESA HELLMANN´S X500G",
-   "p": 2079.99,
+   "p": 2322.23,
    "b": 15,
    "cat": "Aderezos / condimentos",
    "s": true,
@@ -3776,6 +3803,24 @@
    "c": 1173,
    "d": "SAVORA X60GR CAJA X30",
    "p": 21463.41,
+   "b": null,
+   "cat": "Aderezos / condimentos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1332,
+   "d": "KETCHUP NATURA X500GR",
+   "p": 3166.07,
+   "b": 12,
+   "cat": "Aderezos / condimentos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1333,
+   "d": "SAVORA X500GR",
+   "p": 2650.0,
    "b": null,
    "cat": "Aderezos / condimentos",
    "s": true,
@@ -3881,6 +3926,15 @@
    "q": false
   },
   {
+   "c": 27,
+   "d": "LECHE LS SACHET N1 X 1 L.",
+   "p": 1767.39,
+   "b": null,
+   "cat": "Leches",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 28,
    "d": "LECHE ARMONIA ENTERA 1L",
    "p": 1667.14,
@@ -3930,6 +3984,15 @@
    "d": "LECHE CREMIGAL LARGA VIDA SACHET",
    "p": 1415.12,
    "b": 12,
+   "cat": "Leches",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 465,
+   "d": "LECHE LS SACHET N3 X 1 L.",
+   "p": 1767.39,
+   "b": null,
    "cat": "Leches",
    "s": true,
    "q": false
@@ -4009,7 +4072,7 @@
   {
    "c": 1261,
    "d": "LECHE LA CAMPECHANA",
-   "p": 1350.0,
+   "p": 1399.99,
    "b": 8,
    "cat": "Leches",
    "s": true,
@@ -4127,6 +4190,15 @@
    "c": 502,
    "d": "YOG LS CON ROCKLETS",
    "p": 2287.62,
+   "b": 20,
+   "cat": "Yogures",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 642,
+   "d": "YOG LS BEBIBLE X900 VAINILLA",
+   "p": 2436.0,
    "b": 20,
    "cat": "Yogures",
    "s": true,
@@ -4802,15 +4874,6 @@
    "c": 637,
    "d": "TUBO ROTISERO X48 DOÑA GRINGA",
    "p": 5390.0,
-   "b": null,
-   "cat": "Frescos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 790,
-   "d": "RAVIOLES DI LEGNO RICOTA X 1KG",
-   "p": 3300.0,
    "b": null,
    "cat": "Frescos",
    "s": true,
