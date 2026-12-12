@@ -274,7 +274,7 @@
   {
    "c": 129,
    "d": "MORTADELA BOCHA \"CALCHAQUI\"",
-   "p": 8978.78,
+   "p": 9278.8,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -1649,15 +1649,6 @@
    "q": false
   },
   {
-   "c": 258,
-   "d": "FERNET BRANCA 750ML",
-   "p": 16170.0,
-   "b": 12,
-   "cat": "Aperitivos / bebidas con alcohol",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 451,
    "d": "FRIZZE EVOL BLUE 1LT",
    "p": 2112.0,
@@ -2360,6 +2351,15 @@
    "q": false
   },
   {
+   "c": 11,
+   "d": "FLAN CREMIGAL X120G",
+   "p": 573.16,
+   "b": 40,
+   "cat": "Cremigal",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 619,
    "d": "POSTRE CREMIGAL CHOCOLATE",
    "p": 590.0,
@@ -2371,6 +2371,15 @@
   {
    "c": 620,
    "d": "POSTRE CREMIGAL DULCE DE LECHE",
+   "p": 590.0,
+   "b": 40,
+   "cat": "Cremigal",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 621,
+   "d": "POSTRE CREMIGAL VAINILLA",
    "p": 590.0,
    "b": 40,
    "cat": "Cremigal",
@@ -2597,6 +2606,15 @@
    "c": 199,
    "d": "ACEITE DE GIRASOL CAÑUELAS X 1.5L",
    "p": 5345.01,
+   "b": 12,
+   "cat": "Aceites",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 645,
+   "d": "ACEITE GIRASOL FINCA EL LAZO X850ML",
+   "p": 1999.99,
    "b": 12,
    "cat": "Aceites",
    "s": true,
@@ -4154,6 +4172,15 @@
    "c": 471,
    "d": "YOG LS CON CEREAL CLASICO",
    "p": 1961.76,
+   "b": 20,
+   "cat": "Yogures",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 473,
+   "d": "YOGURT C/CEREAL VAINILLA CREMIGAL",
+   "p": 967.36,
    "b": 20,
    "cat": "Yogures",
    "s": true,
