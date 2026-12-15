@@ -1,5 +1,5 @@
 {
- "fecha": "11/12/2026",
+ "fecha": "15/12/2026",
  "productos": [
   {
    "c": 176,
@@ -146,9 +146,9 @@
    "q": false
   },
   {
-   "c": 103,
-   "d": "BARRA DAMBO PUNTA DE AGUA",
-   "p": 11063.25,
+   "c": 104,
+   "d": "SALCHICHON PRIMAVERA BIERZO",
+   "p": 4984.97,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -362,6 +362,15 @@
    "q": false
   },
   {
+   "c": 528,
+   "d": "SALAMIN PICADO GRUESO BIERZO",
+   "p": 18442.01,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 660,
    "d": "SALAME MILAN 1154",
    "p": 11775.68,
@@ -382,7 +391,7 @@
   {
    "c": 904,
    "d": "BOCHITA PRIMAVERA BIERZO",
-   "p": 6144.8,
+   "p": 6190.16,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -391,7 +400,7 @@
   {
    "c": 970,
    "d": "JAMON COCIDO DON ANTONINO",
-   "p": 6221.85,
+   "p": 6532.94,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -400,7 +409,7 @@
   {
    "c": 972,
    "d": "JAMON COSENZA",
-   "p": 5659.95,
+   "p": 5942.77,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -410,15 +419,6 @@
    "c": 973,
    "d": "PALETA DE CERDO CABAÑA DON TOMAS",
    "p": 3654.0,
-   "b": null,
-   "cat": "Fiambres / quesos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1008,
-   "d": "SARDO BLANCO LAS TRES R",
-   "p": 9680.0,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -1019,27 +1019,9 @@
    "q": false
   },
   {
-   "c": 267,
-   "d": "BAGGIO NARANJA X1L",
-   "p": 1622.5,
-   "b": 8,
-   "cat": "Jugos / aguas saborizadas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 268,
    "d": "AGUA VILLA MANAOS X2L PACK X 6",
    "p": 3811.5,
-   "b": null,
-   "cat": "Jugos / aguas saborizadas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 276,
-   "d": "PLACER 1.5 MANZANA",
-   "p": 5850.0,
    "b": null,
    "cat": "Jugos / aguas saborizadas",
    "s": true,
@@ -1082,6 +1064,15 @@
    "q": false
   },
   {
+   "c": 673,
+   "d": "AGUA VILLA MANAOS X600ML X12",
+   "p": 4537.5,
+   "b": null,
+   "cat": "Jugos / aguas saborizadas",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 715,
    "d": "PLACER X500 ANANA X12",
    "p": 5526.15,
@@ -1104,6 +1095,15 @@
    "d": "BAGGIO X 200ML MANZANA",
    "p": 480.34,
    "b": 18,
+   "cat": "Jugos / aguas saborizadas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 977,
+   "d": "AGUA VILLA MANAOS BIDON X6LT",
+   "p": 1897.5,
+   "b": null,
    "cat": "Jugos / aguas saborizadas",
    "s": true,
    "q": false
@@ -1802,15 +1802,6 @@
    "q": false
   },
   {
-   "c": 568,
-   "d": "CAJA DE HAMBURGUESAS KANDY X 40 X 110GR.",
-   "p": 20210.25,
-   "b": null,
-   "cat": "Congelados",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 644,
    "d": "PATY EXPRESS X2 FINITA",
    "p": 1371.5,
@@ -1841,15 +1832,6 @@
    "c": 58,
    "d": "DULCE DE LECHE LS COLONIALX400G",
    "p": 3012.43,
-   "b": null,
-   "cat": "Mastellone",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 130,
-   "d": "DULCE DE LECHE LS REPOSTERO X400G",
-   "p": 3539.76,
    "b": null,
    "cat": "Mastellone",
    "s": true,
@@ -2297,15 +2279,6 @@
    "q": false
   },
   {
-   "c": 90,
-   "d": "JUGO RINDE 2 NAR-BAN X 10 SOBRES",
-   "p": 4940.1,
-   "b": null,
-   "cat": "Jugos en sobres",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 91,
    "d": "JUGO RINDE 2 NARANJA X10 SOBRES",
    "p": 4940.1,
@@ -2342,27 +2315,9 @@
    "q": false
   },
   {
-   "c": 995,
-   "d": "JUGO TANG NARANJA-DURAZNO",
-   "p": 6900.0,
-   "b": null,
-   "cat": "Jugos en sobres",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 11,
    "d": "FLAN CREMIGAL X120G",
    "p": 573.16,
-   "b": 40,
-   "cat": "Cremigal",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 619,
-   "d": "POSTRE CREMIGAL CHOCOLATE",
-   "p": 590.0,
    "b": 40,
    "cat": "Cremigal",
    "s": true,
@@ -2396,15 +2351,6 @@
    "q": false
   },
   {
-   "c": 658,
-   "d": "COCA COLA 2.25ML X8",
-   "p": 33925.0,
-   "b": null,
-   "cat": "Línea Coca-Cola",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 483,
    "d": "MANAOS COLA 2.25 X6",
    "p": 8350.0,
@@ -2416,6 +2362,15 @@
   {
    "c": 806,
    "d": "MANAOS NARANJA X2.25 X6",
+   "p": 8350.0,
+   "b": null,
+   "cat": "Manaos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 807,
+   "d": "MANAOS POMELO BLANCO X2.25 X6",
    "p": 8350.0,
    "b": null,
    "cat": "Manaos",
@@ -2450,18 +2405,18 @@
    "q": false
   },
   {
-   "c": 985,
-   "d": "MANAOS LIMA X600 X12",
-   "p": 6510.0,
+   "c": 893,
+   "d": "MANAOS TONICA X2.25 X6",
+   "p": 8350.0,
    "b": null,
    "cat": "Manaos",
    "s": true,
    "q": false
   },
   {
-   "c": 1018,
-   "d": "MANAOS TONICA S/AZUCAR",
-   "p": 3500.0,
+   "c": 985,
+   "d": "MANAOS LIMA X600 X12",
+   "p": 6200.0,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -2693,27 +2648,9 @@
    "q": false
   },
   {
-   "c": 567,
-   "d": "PAN DE HAMBURGUESAS PANAZO X4",
-   "p": 1294.61,
-   "b": null,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 663,
    "d": "PAN DULCE BENJAMIN C/FRUTA 400GR.",
    "p": 2055.63,
-   "b": 8,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 664,
-   "d": "PAN DULCE BENJAMIN C/CHIP 400GR",
-   "p": 2186.25,
    "b": 8,
    "cat": "Panificados",
    "s": true,
@@ -2749,15 +2686,6 @@
   {
    "c": 1168,
    "d": "PAN DULCE NEVARES CHIPS X500GR",
-   "p": 2350.0,
-   "b": 10,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1169,
-   "d": "PAN DULCE NEVARES CON FRUTA X500GR",
    "p": 2350.0,
    "b": 10,
    "cat": "Panificados",
@@ -2819,10 +2747,37 @@
    "q": false
   },
   {
+   "c": 1307,
+   "d": "PAN LACTAL BLANCO CHICO EL REMANZO",
+   "p": 1090.0,
+   "b": 15,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1308,
+   "d": "PAN LACTAL SALVADO CHICO EL REMANZO",
+   "p": 1090.0,
+   "b": 15,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1309,
    "d": "PAN DE CAMPO CHICO EL REMANZO",
    "p": 1090.0,
    "b": 15,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1310,
+   "d": "PAN DE PANCHO CORTO EL REMANZO",
+   "p": 850.0,
+   "b": 16,
    "cat": "Panificados",
    "s": true,
    "q": false
@@ -2864,10 +2819,10 @@
    "q": false
   },
   {
-   "c": 1315,
-   "d": "PAN DE PANCHO LARGO EL REMANZO",
-   "p": 1008.0,
-   "b": 10,
+   "c": 1316,
+   "d": "PAN HAMBURGUESA GRANDE EL REMANZO",
+   "p": 990.0,
+   "b": 15,
    "cat": "Panificados",
    "s": true,
    "q": false
@@ -3863,6 +3818,15 @@
    "q": false
   },
   {
+   "c": 17,
+   "d": "FINLANDIA LIGHT X180G",
+   "p": 2562.27,
+   "b": 12,
+   "cat": "Quesos untables",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 19,
    "d": "CASANCREM ENTERO 290G",
    "p": 4484.69,
@@ -4151,15 +4115,6 @@
    "q": false
   },
   {
-   "c": 30,
-   "d": "YOGUR BEBIBLE CREMIGAL FRUTILLA X 900CC.",
-   "p": 1278.15,
-   "b": null,
-   "cat": "Yogures",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 319,
    "d": "ACTIMEL LS MULTIFRUTA X100G X 6",
    "p": 13514.04,
@@ -4263,6 +4218,15 @@
    "d": "YOG LS BEBIBLE ALFAJOR X900",
    "p": 1939.15,
    "b": null,
+   "cat": "Yogures",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1334,
+   "d": "YOG LS BEBIBLE X900 DURAZNO",
+   "p": 2436.0,
+   "b": 20,
    "cat": "Yogures",
    "s": true,
    "q": false
@@ -4844,6 +4808,15 @@
    "q": false
   },
   {
+   "c": 34,
+   "d": "SORRENTINOS DI LEGNO JAMON Y MUZZA X800GRS",
+   "p": 3210.0,
+   "b": null,
+   "cat": "Frescos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 35,
    "d": "RAVIOLES DI LEGNO CUATRO QUESOS X1KG",
    "p": 3300.0,
@@ -4907,6 +4880,15 @@
    "q": false
   },
   {
+   "c": 790,
+   "d": "RAVIOLES DI LEGNO RICOTA X 1KG",
+   "p": 3300.0,
+   "b": null,
+   "cat": "Frescos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 906,
    "d": "RAVIOLES DILEGNO ESPINACAS 1KG",
    "p": 3300.0,
@@ -4963,7 +4945,7 @@
   {
    "c": 299,
    "d": "SOL PAMPEANO TIRABUZON X500GRS",
-   "p": 772.2,
+   "p": 750.0,
    "b": 15,
    "cat": "Fideos",
    "s": true,
@@ -4972,7 +4954,7 @@
   {
    "c": 300,
    "d": "SOL PAMPEANO SPAGUETTI X500",
-   "p": 772.2,
+   "p": 750.0,
    "b": 20,
    "cat": "Fideos",
    "s": true,
@@ -4981,7 +4963,7 @@
   {
    "c": 301,
    "d": "SOL PAMPEANO MOSTACHOL RAYADO X500GRS",
-   "p": 772.2,
+   "p": 750.0,
    "b": null,
    "cat": "Fideos",
    "s": true,
@@ -4990,7 +4972,7 @@
   {
    "c": 304,
    "d": "SOL PAMPEANO RIGATTI X500",
-   "p": 772.2,
+   "p": 750.0,
    "b": 15,
    "cat": "Fideos",
    "s": true,
@@ -4999,7 +4981,7 @@
   {
    "c": 308,
    "d": "SOL PAMPEANO CORNETIN X500G",
-   "p": 772.2,
+   "p": 750.0,
    "b": null,
    "cat": "Fideos",
    "s": true,
@@ -5035,7 +5017,7 @@
   {
    "c": 314,
    "d": "SOL PAMPEANO TALLARIN X500G",
-   "p": 772.2,
+   "p": 750.0,
    "b": 20,
    "cat": "Fideos",
    "s": true,
@@ -5044,7 +5026,7 @@
   {
    "c": 325,
    "d": "SOL PAMPEANO CODITO X500G",
-   "p": 772.2,
+   "p": 750.0,
    "b": 15,
    "cat": "Fideos",
    "s": true,
@@ -5062,7 +5044,7 @@
   {
    "c": 327,
    "d": "SOL PAMPEANO AVE MARIA X500G",
-   "p": 772.2,
+   "p": 750.0,
    "b": 15,
    "cat": "Fideos",
    "s": true,
@@ -5071,7 +5053,7 @@
   {
    "c": 328,
    "d": "SOL PAMPEANO MOSTACHOL LISO X500G",
-   "p": 772.2,
+   "p": 750.0,
    "b": 15,
    "cat": "Fideos",
    "s": true,
@@ -5080,7 +5062,7 @@
   {
    "c": 329,
    "d": "SOL PAMPEANO CELENTANO X500G",
-   "p": 772.2,
+   "p": 750.0,
    "b": 15,
    "cat": "Fideos",
    "s": true,
@@ -5089,7 +5071,16 @@
   {
    "c": 330,
    "d": "SOL PAMPEANO DEDALITOS X 500G",
-   "p": 772.2,
+   "p": 750.0,
+   "b": 15,
+   "cat": "Fideos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 332,
+   "d": "SOL PAMPEANO TIRABUZON TRICOLOR",
+   "p": 980.01,
    "b": 15,
    "cat": "Fideos",
    "s": true,
@@ -5098,7 +5089,7 @@
   {
    "c": 572,
    "d": "SOL PAMPEANO CODO X500GRS",
-   "p": 772.2,
+   "p": 750.0,
    "b": 15,
    "cat": "Fideos",
    "s": true,
@@ -5134,7 +5125,7 @@
   {
    "c": 934,
    "d": "SOL PAMPEANO CABELLITO X500G",
-   "p": 772.2,
+   "p": 750.0,
    "b": 15,
    "cat": "Fideos",
    "s": true,
