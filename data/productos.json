@@ -1,5 +1,5 @@
 {
- "fecha": "15/12/2026",
+ "fecha": "17/12/2026",
  "productos": [
   {
    "c": 176,
@@ -67,7 +67,7 @@
   {
    "c": 1240,
    "d": "CERVEZA MILLER CAJON 1 L",
-   "p": 37000.0,
+   "p": 38000.0,
    "b": null,
    "cat": "Cervezas",
    "s": true,
@@ -131,15 +131,6 @@
    "c": 96,
    "d": "BONDIOLA BIERZO X KG",
    "p": 22382.87,
-   "b": null,
-   "cat": "Fiambres / quesos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 99,
-   "d": "PALETA DE CERDO ORFEBRE",
-   "p": 4627.03,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -443,15 +434,6 @@
    "q": false
   },
   {
-   "c": 1034,
-   "d": "CREMOSO LAS VARAS",
-   "p": 7400.0,
-   "b": null,
-   "cat": "Fiambres / quesos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1057,
    "d": "PATEGRAS LAS TRES R",
    "p": 10340.0,
@@ -506,18 +488,18 @@
    "q": false
   },
   {
-   "c": 1108,
-   "d": "BARRA TYBO LAS VARAS",
-   "p": 8346.0,
+   "c": 1141,
+   "d": "CREMOSO NEVARES",
+   "p": 7940.46,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
    "q": false
   },
   {
-   "c": 1141,
-   "d": "CREMOSO NEVARES",
-   "p": 7940.46,
+   "c": 1148,
+   "d": "CREMOSO PILAR DEL NORTE",
+   "p": 6355.29,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -562,7 +544,7 @@
   {
    "c": 1325,
    "d": "SALAME MILAN 66",
-   "p": 8998.8,
+   "p": 8950.0,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -616,7 +598,7 @@
   {
    "c": 227,
    "d": "GALLE PITUSAS BLACK X130G",
-   "p": 849.74,
+   "p": 829.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -652,7 +634,7 @@
   {
    "c": 369,
    "d": "GALLE PITUSAS VAINILLA X160G",
-   "p": 849.74,
+   "p": 829.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -661,7 +643,7 @@
   {
    "c": 370,
    "d": "GALLE PITUSAS JALEA FRAMB X140G",
-   "p": 849.74,
+   "p": 829.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -670,7 +652,7 @@
   {
    "c": 372,
    "d": "GALLE PITUSAS FRUTILLA X160G",
-   "p": 849.74,
+   "p": 829.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -679,7 +661,7 @@
   {
    "c": 373,
    "d": "GALLE PITUSAS CHOCOLATE X160G",
-   "p": 849.74,
+   "p": 829.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -688,7 +670,7 @@
   {
    "c": 374,
    "d": "GALLE PITUSAS MERENGUE X120G",
-   "p": 849.74,
+   "p": 829.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -697,7 +679,7 @@
   {
    "c": 386,
    "d": "GALLE PITUSAS LIMON X160G",
-   "p": 849.74,
+   "p": 829.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -706,7 +688,7 @@
   {
    "c": 546,
    "d": "GALLE PITUSAS MOUSE X160GRS",
-   "p": 849.74,
+   "p": 829.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -787,7 +769,7 @@
   {
    "c": 749,
    "d": "GALLE PARNOR MINI CHIPS X120G",
-   "p": 849.74,
+   "p": 829.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -798,15 +780,6 @@
    "d": "GALLE PARNOR FRUTOS DEL BOSQUE",
    "p": 792.85,
    "b": 30,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 894,
-   "d": "GALLE SURTIDAS BAGLEY 400GR",
-   "p": 2517.91,
-   "b": 21,
    "cat": "Galletitas",
    "s": true,
    "q": false
@@ -922,7 +895,7 @@
   {
    "c": 1177,
    "d": "GALL TOCOÑATO ESTRELLITAS X400GR",
-   "p": 1220.0,
+   "p": 1199.99,
    "b": 12,
    "cat": "Galletitas",
    "s": true,
@@ -931,7 +904,7 @@
   {
    "c": 1178,
    "d": "GALL TOCOÑATO TONITAS X400GR",
-   "p": 1220.0,
+   "p": 1199.99,
    "b": 12,
    "cat": "Galletitas",
    "s": true,
@@ -1253,24 +1226,6 @@
    "q": false
   },
   {
-   "c": 1289,
-   "d": "GILLETE PRESTO TRES FILOS",
-   "p": 1552.5,
-   "b": null,
-   "cat": "Limpieza",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1290,
-   "d": "COLGATE FAMILIAR MX PROT X180GR",
-   "p": 2567.95,
-   "b": null,
-   "cat": "Limpieza",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 635,
    "d": "FAMILY COCINA ROSS 3X150",
    "p": 1245.6,
@@ -1311,15 +1266,6 @@
    "d": "PAÑUELITOS ELEGANTE DH X6",
    "p": 799.27,
    "b": 30,
-   "cat": "Papeles higiénicos / cocina",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1237,
-   "d": "PAPEL HIGIENICO MILI 4X30MT",
-   "p": 2400.0,
-   "b": 24,
    "cat": "Papeles higiénicos / cocina",
    "s": true,
    "q": false
@@ -1453,7 +1399,7 @@
   {
    "c": 1271,
    "d": "CAJON DE HUEVOS ORIGINAL MEDIANO",
-   "p": 48000.0,
+   "p": 45000.0,
    "b": null,
    "cat": "Varios",
    "s": true,
@@ -1465,6 +1411,15 @@
    "p": 1840.0,
    "b": null,
    "cat": "Varios",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 148,
+   "d": "VINO VIÑAS DE ALVEAR CLASICO TINTO 1.125ML",
+   "p": 13310.0,
+   "b": null,
+   "cat": "Vinos",
    "s": true,
    "q": false
   },
@@ -1631,15 +1586,6 @@
    "q": false
   },
   {
-   "c": 142,
-   "d": "FEDERICO DE ALVEAR EXTRA DULCE X6",
-   "p": 20100.18,
-   "b": null,
-   "cat": "Aperitivos / bebidas con alcohol",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 242,
    "d": "CHANDON DELICE ROSÈ X750ML",
    "p": 11550.0,
@@ -1707,6 +1653,15 @@
    "d": "PETACAS CRIADORES WHISKY X12",
    "p": 22440.1,
    "b": null,
+   "cat": "Aperitivos / bebidas con alcohol",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 990,
+   "d": "PLATO VOLADOR BERRIES 750CC",
+   "p": 8100.0,
+   "b": 6,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
    "q": false
@@ -1832,6 +1787,15 @@
    "c": 58,
    "d": "DULCE DE LECHE LS COLONIALX400G",
    "p": 3012.43,
+   "b": null,
+   "cat": "Mastellone",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 130,
+   "d": "DULCE DE LECHE LS REPOSTERO X400G",
+   "p": 3539.76,
    "b": null,
    "cat": "Mastellone",
    "s": true,
@@ -2297,15 +2261,6 @@
    "q": false
   },
   {
-   "c": 832,
-   "d": "JUGO TANG NARANJA",
-   "p": 6900.0,
-   "b": null,
-   "cat": "Jugos en sobres",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 842,
    "d": "JUGO TANG FRUTILLA",
    "p": 6900.0,
@@ -2614,7 +2569,7 @@
   {
    "c": 647,
    "d": "AZUCAR FINCA EL LAZO",
-   "p": 899.99,
+   "p": 910.0,
    "b": 10,
    "cat": "Azúcar / endulzantes",
    "s": true,
@@ -2642,6 +2597,15 @@
    "c": 271,
    "d": "PAN LACTAL DE MESA BLANCO NEVARES",
    "p": 1280.0,
+   "b": null,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 567,
+   "d": "PAN DE HAMBURGUESAS PANAZO X4",
+   "p": 1294.61,
    "b": null,
    "cat": "Panificados",
    "s": true,
@@ -2822,6 +2786,42 @@
    "c": 1316,
    "d": "PAN HAMBURGUESA GRANDE EL REMANZO",
    "p": 990.0,
+   "b": 15,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1362,
+   "d": "BUDIN VALENCIANO CHIPS 170GR",
+   "p": 1120.21,
+   "b": 15,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1363,
+   "d": "BUDIN VALENCIANO FRUTAS 170GR",
+   "p": 1120.21,
+   "b": 15,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1364,
+   "d": "BUDIN VALENCIANO VAINILLA 170GR",
+   "p": 1120.21,
+   "b": 15,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1365,
+   "d": "BUDIN VALENCIANO MARMOLADO 170GR",
+   "p": 1120.21,
    "b": 15,
    "cat": "Panificados",
    "s": true,
@@ -3531,7 +3531,7 @@
   },
   {
    "c": 1210,
-   "d": "CHIMICHURRI LIQ SUAVE 250CC AROMAS & SAB",
+   "d": "CHIMI. LIQ SUAVE 250CC AROMAS & SAB",
    "p": 950.67,
    "b": 24,
    "cat": "Condimentos / saborizantes",
@@ -3541,6 +3541,15 @@
   {
    "c": 1211,
    "d": "SAL PARRILLERA 250G AROMAS & SAB",
+   "p": 2110.0,
+   "b": 12,
+   "cat": "Condimentos / saborizantes",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1212,
+   "d": "SAL DE AJO 250G AROMAS & SABORES",
    "p": 2110.0,
    "b": 12,
    "cat": "Condimentos / saborizantes",
@@ -3677,6 +3686,24 @@
    "c": 1291,
    "d": "SAL FINA DOS ANCLAS EST X500",
    "p": 1088.89,
+   "b": 24,
+   "cat": "Condimentos / saborizantes",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1366,
+   "d": "PIMIENTA NEGRA EN GRANO 25G AROMAS & SAB",
+   "p": 690.69,
+   "b": 50,
+   "cat": "Condimentos / saborizantes",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1367,
+   "d": "CHIMI. LIQ PICANTE 250CC AROMAS & SAB",
+   "p": 950.67,
    "b": 24,
    "cat": "Condimentos / saborizantes",
    "s": true,
@@ -3821,15 +3848,6 @@
    "c": 17,
    "d": "FINLANDIA LIGHT X180G",
    "p": 2562.27,
-   "b": 12,
-   "cat": "Quesos untables",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 19,
-   "d": "CASANCREM ENTERO 290G",
-   "p": 4484.69,
    "b": 12,
    "cat": "Quesos untables",
    "s": true,
@@ -4070,6 +4088,15 @@
    "q": false
   },
   {
+   "c": 1335,
+   "d": "LECHE LA CAMPECHANA DESCREMADA",
+   "p": 1399.99,
+   "b": 8,
+   "cat": "Leches",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 12,
    "d": "YOG LS FIRME X190G FRUTILLA",
    "p": 1669.53,
@@ -4108,6 +4135,15 @@
   {
    "c": 29,
    "d": "YOGUR BEBIBLE CREMIGAL VAINILLA X 900CC.",
+   "p": 1278.15,
+   "b": null,
+   "cat": "Yogures",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 30,
+   "d": "YOGUR BEBIBLE CREMIGAL FRUTILLA X 900CC.",
    "p": 1278.15,
    "b": null,
    "cat": "Yogures",
@@ -4331,15 +4367,6 @@
    "q": false
   },
   {
-   "c": 165,
-   "d": "MANI CERVECERO CLASICO X900GRS MANITOON",
-   "p": 5192.0,
-   "b": null,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 166,
    "d": "MANI CERVECERO PIZZA X900GRS MANITOON",
    "p": 5188.7,
@@ -4380,15 +4407,6 @@
    "d": "KRACHITOS PAPAS CT X420G",
    "p": 7532.0,
    "b": 7,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 481,
-   "d": "KRACHITOS PAPA CHEDDAR X330GR",
-   "p": 5655.42,
-   "b": 10,
    "cat": "Snacks",
    "s": true,
    "q": false
@@ -4574,6 +4592,240 @@
    "q": false
   },
   {
+   "c": 1336,
+   "d": "PAPAS ESPAÑOLAS BURBUJAS 420GR",
+   "p": 6285.9,
+   "b": 8,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1337,
+   "d": "PAPAS AMERICANA BURBUJAS 500GR",
+   "p": 7484.92,
+   "b": 8,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1338,
+   "d": "PAPAS JAMON SERR BURBUJAS 350GR",
+   "p": 6794.35,
+   "b": 8,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1339,
+   "d": "PALITOS DE MAIZ BURBUJAS X1KG",
+   "p": 4915.56,
+   "b": 5,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1340,
+   "d": "PALITOS SALADOS BURBUJAS 20GR X20U",
+   "p": 2270.91,
+   "b": 10,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1341,
+   "d": "PALITOS SALADOS BURBUJAS 800GR",
+   "p": 5791.26,
+   "b": 8,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1342,
+   "d": "PALITOS SALADOS BURBUJAS 150GR",
+   "p": 989.74,
+   "b": 50,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1343,
+   "d": "PAPAS BASTON BURBUJAS 1KG",
+   "p": 12812.97,
+   "b": 10,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1344,
+   "d": "GRILL CRIPS ASADO BURBUJAS 60GR",
+   "p": 1096.33,
+   "b": 45,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1345,
+   "d": "PAPAS PAY BURBUJAS 1KG",
+   "p": 12812.96,
+   "b": 6,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1346,
+   "d": "PAPAS PAY BURBUJAS X60GR",
+   "p": 1757.43,
+   "b": 50,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1347,
+   "d": "MAIZ INFLADO BURBUJAS X80GR",
+   "p": 682.61,
+   "b": 30,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1348,
+   "d": "MAIZ INFLADO BURBUJAS 15GR X30U",
+   "p": 3880.22,
+   "b": 10,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1349,
+   "d": "WORMYS KETCHUP BURBUJAS 400GR",
+   "p": 2867.07,
+   "b": 10,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1350,
+   "d": "JAMCITOS BURBUJAS 400GR",
+   "p": 2867.07,
+   "b": 10,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1351,
+   "d": "BOLITAS COLOR BURBUJAS 400GR",
+   "p": 3275.89,
+   "b": 10,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1352,
+   "d": "MAIZ INFLADO BURBUJAS 1KG",
+   "p": 5049.77,
+   "b": 10,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1353,
+   "d": "POCHOCLO ACARAMELADO BURBUJA 80GR",
+   "p": 812.97,
+   "b": 30,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1354,
+   "d": "BOLITA DE COLOR BURBUJAS 20GR X30U",
+   "p": 3464.84,
+   "b": 10,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1355,
+   "d": "PAPAS ESPAÑOLAS BURBUJAS 1KG",
+   "p": 13339.77,
+   "b": 5,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1356,
+   "d": "PAPAS AMERICANAS BURBUJAS 1KG",
+   "p": 13339.77,
+   "b": 5,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1357,
+   "d": "JAMCITO BURBUJAS 80GR",
+   "p": 609.38,
+   "b": 30,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1358,
+   "d": "BOLITA DE CHOCOLATE BURBUJAS 2KG",
+   "p": 11863.4,
+   "b": null,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1359,
+   "d": "ARITOS FRUTALES BURBUJAS 2KG",
+   "p": 10386.8,
+   "b": null,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1360,
+   "d": "ALMOHADITA CHOCO BURBUJAS 2KG",
+   "p": 13256.05,
+   "b": null,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1361,
+   "d": "ALMOHADITA FRUTIL BURBUJAS 2KG",
+   "p": 13256.05,
+   "b": null,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 38,
    "d": "CREMA LS COCINAR X330ML",
    "p": 3465.82,
@@ -4640,15 +4892,6 @@
    "c": 49,
    "d": "MANTECA SERENISIMA X100GRS",
    "p": 1847.9,
-   "b": 20,
-   "cat": "Cremas / mantecas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1091,
-   "d": "MANTECA TREMBLAY X100G",
-   "p": 1436.4,
    "b": 20,
    "cat": "Cremas / mantecas",
    "s": true,
@@ -4961,15 +5204,6 @@
    "q": false
   },
   {
-   "c": 301,
-   "d": "SOL PAMPEANO MOSTACHOL RAYADO X500GRS",
-   "p": 750.0,
-   "b": null,
-   "cat": "Fideos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 304,
    "d": "SOL PAMPEANO RIGATTI X500",
    "p": 750.0,
@@ -4999,7 +5233,7 @@
   {
    "c": 312,
    "d": "MONTE LIRIO AL HUEVO N4 NIDO",
-   "p": 1926.4,
+   "p": 1850.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5008,7 +5242,7 @@
   {
    "c": 313,
    "d": "MONTE LIRIO AL HUEVO N3 NIDO",
-   "p": 1926.4,
+   "p": 1850.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5098,7 +5332,7 @@
   {
    "c": 639,
    "d": "MONTE LIRIO AL HUEVO N1 NIDO",
-   "p": 1926.4,
+   "p": 1850.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5107,7 +5341,7 @@
   {
    "c": 640,
    "d": "MONTE LIRIO ESPINACA N2 NIDO",
-   "p": 1926.4,
+   "p": 1850.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5116,7 +5350,7 @@
   {
    "c": 733,
    "d": "MONTE LIRIO AL HUEVO N2 NIDO",
-   "p": 1926.4,
+   "p": 1850.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5143,7 +5377,7 @@
   {
    "c": 1045,
    "d": "MONTE LIRIO DOBLADITOS N2",
-   "p": 1926.4,
+   "p": 1850.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5197,7 +5431,7 @@
   {
    "c": 1103,
    "d": "MONTE LIRIO CABELLO DE ANGEL",
-   "p": 1926.4,
+   "p": 1850.0,
    "b": 10,
    "cat": "Fideos",
    "s": true,
