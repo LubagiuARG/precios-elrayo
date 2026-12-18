@@ -2324,27 +2324,9 @@
    "q": false
   },
   {
-   "c": 11,
-   "d": "FLAN CREMIGAL X120G",
-   "p": 573.16,
-   "b": 40,
-   "cat": "Cremigal",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 620,
-   "d": "POSTRE CREMIGAL DULCE DE LECHE",
-   "p": 590.0,
-   "b": 40,
-   "cat": "Cremigal",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 621,
    "d": "POSTRE CREMIGAL VAINILLA",
-   "p": 590.0,
+   "p": 621.45,
    "b": 40,
    "cat": "Cremigal",
    "s": true,
@@ -2612,15 +2594,6 @@
    "q": false
   },
   {
-   "c": 178,
-   "d": "AZUCAR LEDESMA X 1KG",
-   "p": 1318.9,
-   "b": 10,
-   "cat": "Azúcar / endulzantes",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 647,
    "d": "AZUCAR FINCA EL LAZO",
    "p": 910.0,
@@ -2661,15 +2634,6 @@
    "d": "PAN DE HAMBURGUESAS PANAZO X4",
    "p": 1294.61,
    "b": null,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 663,
-   "d": "PAN DULCE BENJAMIN C/FRUTA 400GR.",
-   "p": 2055.63,
-   "b": 8,
    "cat": "Panificados",
    "s": true,
    "q": false
@@ -4054,7 +4018,7 @@
   {
    "c": 157,
    "d": "LECHE CREMIGAL LARGA VIDA SACHET",
-   "p": 1415.12,
+   "p": 1436.34,
    "b": 12,
    "cat": "Leches",
    "s": true,
@@ -4207,16 +4171,7 @@
   {
    "c": 29,
    "d": "YOGUR BEBIBLE CREMIGAL VAINILLA X 900CC.",
-   "p": 1278.15,
-   "b": null,
-   "cat": "Yogures",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 30,
-   "d": "YOGUR BEBIBLE CREMIGAL FRUTILLA X 900CC.",
-   "p": 1278.15,
+   "p": 1282.85,
    "b": null,
    "cat": "Yogures",
    "s": true,
@@ -4243,7 +4198,7 @@
   {
    "c": 473,
    "d": "YOGURT C/CEREAL VAINILLA CREMIGAL",
-   "p": 967.36,
+   "p": 1018.92,
    "b": 20,
    "cat": "Yogures",
    "s": true,
@@ -4252,7 +4207,7 @@
   {
    "c": 474,
    "d": "YOGURT C/CEREAL FRUTILLA CREMIGAL",
-   "p": 967.36,
+   "p": 1018.92,
    "b": 20,
    "cat": "Yogures",
    "s": true,
@@ -4261,7 +4216,7 @@
   {
    "c": 475,
    "d": "YOGURT X 120 VAINILLA CREMIGAL",
-   "p": 467.07,
+   "p": 491.96,
    "b": 40,
    "cat": "Yogures",
    "s": true,
@@ -4270,7 +4225,7 @@
   {
    "c": 476,
    "d": "YOGURT X 120 FRUTILLA CREMIGAL",
-   "p": 467.07,
+   "p": 491.96,
    "b": 40,
    "cat": "Yogures",
    "s": true,
@@ -4954,7 +4909,7 @@
   {
    "c": 1228,
    "d": "CREMA DE LECHE CREMIGAL 190G",
-   "p": 1725.65,
+   "p": 1784.9,
    "b": 20,
    "cat": "Cremas / mantecas",
    "s": true,
