@@ -1,5 +1,5 @@
 {
- "fecha": "17/12/2026",
+ "fecha": "18/12/2026",
  "productos": [
   {
    "c": 176,
@@ -544,7 +544,7 @@
   {
    "c": 1325,
    "d": "SALAME MILAN 66",
-   "p": 8950.0,
+   "p": 8998.8,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -598,7 +598,7 @@
   {
    "c": 227,
    "d": "GALLE PITUSAS BLACK X130G",
-   "p": 829.74,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -634,7 +634,7 @@
   {
    "c": 369,
    "d": "GALLE PITUSAS VAINILLA X160G",
-   "p": 829.74,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -643,7 +643,7 @@
   {
    "c": 370,
    "d": "GALLE PITUSAS JALEA FRAMB X140G",
-   "p": 829.74,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -652,7 +652,7 @@
   {
    "c": 372,
    "d": "GALLE PITUSAS FRUTILLA X160G",
-   "p": 829.74,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -661,7 +661,7 @@
   {
    "c": 373,
    "d": "GALLE PITUSAS CHOCOLATE X160G",
-   "p": 829.74,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -670,7 +670,7 @@
   {
    "c": 374,
    "d": "GALLE PITUSAS MERENGUE X120G",
-   "p": 829.74,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -679,7 +679,7 @@
   {
    "c": 386,
    "d": "GALLE PITUSAS LIMON X160G",
-   "p": 829.74,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -688,7 +688,7 @@
   {
    "c": 546,
    "d": "GALLE PITUSAS MOUSE X160GRS",
-   "p": 829.74,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -769,7 +769,7 @@
   {
    "c": 749,
    "d": "GALLE PARNOR MINI CHIPS X120G",
-   "p": 829.74,
+   "p": 849.74,
    "b": 30,
    "cat": "Galletitas",
    "s": true,
@@ -895,7 +895,7 @@
   {
    "c": 1177,
    "d": "GALL TOCOÑATO ESTRELLITAS X400GR",
-   "p": 1199.99,
+   "p": 1220.0,
    "b": 12,
    "cat": "Galletitas",
    "s": true,
@@ -904,7 +904,7 @@
   {
    "c": 1178,
    "d": "GALL TOCOÑATO TONITAS X400GR",
-   "p": 1199.99,
+   "p": 1220.0,
    "b": 12,
    "cat": "Galletitas",
    "s": true,
@@ -969,6 +969,60 @@
    "d": "JUGUITOS SURTIDOS NIKITOS X20",
    "p": 6500.0,
    "b": null,
+   "cat": "Golosinas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1369,
+   "d": "GARRAPIÑADA ALTEZA 80GR",
+   "p": 600.0,
+   "b": 60,
+   "cat": "Golosinas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1370,
+   "d": "GARRAPIÑADA GEORGALOS 100GR",
+   "p": 800.0,
+   "b": 36,
+   "cat": "Golosinas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1376,
+   "d": "TURRON ALTEZA MANI X70GR",
+   "p": 500.0,
+   "b": 36,
+   "cat": "Golosinas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1377,
+   "d": "TURRON ARCOR MANI X120GR",
+   "p": 1500.0,
+   "b": 18,
+   "cat": "Golosinas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1378,
+   "d": "TURRON GEORGALOS CON MIEL X80GR",
+   "p": 650.0,
+   "b": 36,
+   "cat": "Golosinas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1379,
+   "d": "TURRON GEORGALOS MANI CROCANTE X80GR",
+   "p": 770.0,
+   "b": 36,
    "cat": "Golosinas",
    "s": true,
    "q": false
@@ -1399,7 +1453,7 @@
   {
    "c": 1271,
    "d": "CAJON DE HUEVOS ORIGINAL MEDIANO",
-   "p": 45000.0,
+   "p": 48000.0,
    "b": null,
    "cat": "Varios",
    "s": true,
@@ -1734,6 +1788,15 @@
    "d": "ESPUMANTE MUMM LEGER X750",
    "p": 6534.26,
    "b": null,
+   "cat": "Aperitivos / bebidas con alcohol",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1368,
+   "d": "CHANDONE DEMI SEC 750CC",
+   "p": 12500.0,
+   "b": 6,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
    "q": false
@@ -2207,15 +2270,6 @@
    "q": false
   },
   {
-   "c": 85,
-   "d": "JUGO RINDE 2 MIX FRUTAL X10 SOBRES",
-   "p": 4940.1,
-   "b": null,
-   "cat": "Jugos en sobres",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 86,
    "d": "JUGO RINDE 2 ANANA X10 SOBRES",
    "p": 4940.1,
@@ -2648,15 +2702,6 @@
    "q": false
   },
   {
-   "c": 1168,
-   "d": "PAN DULCE NEVARES CHIPS X500GR",
-   "p": 2350.0,
-   "b": 10,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1266,
    "d": "PAN RALLADO BRAGADO X400GR",
    "p": 770.5,
@@ -2823,6 +2868,51 @@
    "d": "BUDIN VALENCIANO MARMOLADO 170GR",
    "p": 1120.21,
    "b": 15,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1371,
+   "d": "PAN DULCE ARCOR FRUTA X400GR",
+   "p": 5500.0,
+   "b": 12,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1372,
+   "d": "PAN DULCE BIMBO FRUTA 400GR",
+   "p": 3750.0,
+   "b": 12,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1373,
+   "d": "PAN DULCE GEORGALOS CHIPS X400GR",
+   "p": 4850.0,
+   "b": 12,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1374,
+   "d": "PAN DULCE MARCOLLA FRUTAS X400GR",
+   "p": 2900.0,
+   "b": 8,
+   "cat": "Panificados",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1375,
+   "d": "PAN DULCE S&P CHIPS X400GR",
+   "p": 1990.0,
+   "b": 6,
    "cat": "Panificados",
    "s": true,
    "q": false
@@ -3890,26 +3980,8 @@
    "q": false
   },
   {
-   "c": 1098,
-   "d": "UNTABLE TREMBLAY CLAS X180G",
-   "p": 1802.79,
-   "b": 12,
-   "cat": "Quesos untables",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1099,
    "d": "UNTABLE TREMBLAY POR SALUT X180G",
-   "p": 1802.79,
-   "b": 12,
-   "cat": "Quesos untables",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1100,
-   "d": "UNTABLE TREMBLAY JAMON X180G",
    "p": 1802.79,
    "b": 12,
    "cat": "Quesos untables",
@@ -4709,24 +4781,6 @@
    "q": false
   },
   {
-   "c": 1349,
-   "d": "WORMYS KETCHUP BURBUJAS 400GR",
-   "p": 2867.07,
-   "b": 10,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1350,
-   "d": "JAMCITOS BURBUJAS 400GR",
-   "p": 2867.07,
-   "b": 10,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1351,
    "d": "BOLITAS COLOR BURBUJAS 400GR",
    "p": 3275.89,
@@ -4755,8 +4809,8 @@
   },
   {
    "c": 1354,
-   "d": "BOLITA DE COLOR BURBUJAS 20GR X30U",
-   "p": 3464.84,
+   "d": "BOLITA DE COLOR BURBUJAS 80GR",
+   "p": 609.39,
    "b": 10,
    "cat": "Snacks",
    "s": true,
@@ -4810,15 +4864,6 @@
   {
    "c": 1360,
    "d": "ALMOHADITA CHOCO BURBUJAS 2KG",
-   "p": 13256.05,
-   "b": null,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1361,
-   "d": "ALMOHADITA FRUTIL BURBUJAS 2KG",
    "p": 13256.05,
    "b": null,
    "cat": "Snacks",
@@ -5233,7 +5278,7 @@
   {
    "c": 312,
    "d": "MONTE LIRIO AL HUEVO N4 NIDO",
-   "p": 1850.0,
+   "p": 1926.4,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5242,7 +5287,7 @@
   {
    "c": 313,
    "d": "MONTE LIRIO AL HUEVO N3 NIDO",
-   "p": 1850.0,
+   "p": 1926.4,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5332,7 +5377,7 @@
   {
    "c": 639,
    "d": "MONTE LIRIO AL HUEVO N1 NIDO",
-   "p": 1850.0,
+   "p": 1926.4,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5341,7 +5386,7 @@
   {
    "c": 640,
    "d": "MONTE LIRIO ESPINACA N2 NIDO",
-   "p": 1850.0,
+   "p": 1926.4,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5350,7 +5395,7 @@
   {
    "c": 733,
    "d": "MONTE LIRIO AL HUEVO N2 NIDO",
-   "p": 1850.0,
+   "p": 1926.4,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5377,7 +5422,7 @@
   {
    "c": 1045,
    "d": "MONTE LIRIO DOBLADITOS N2",
-   "p": 1850.0,
+   "p": 1926.4,
    "b": 10,
    "cat": "Fideos",
    "s": true,
@@ -5431,7 +5476,7 @@
   {
    "c": 1103,
    "d": "MONTE LIRIO CABELLO DE ANGEL",
-   "p": 1850.0,
+   "p": 1926.4,
    "b": 10,
    "cat": "Fideos",
    "s": true,
