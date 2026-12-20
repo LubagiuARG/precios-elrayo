@@ -1,5 +1,5 @@
 {
- "fecha": "18/12/2026",
+ "fecha": "20/12/2026",
  "productos": [
   {
    "c": 176,
@@ -67,7 +67,7 @@
   {
    "c": 1240,
    "d": "CERVEZA MILLER CAJON 1 L",
-   "p": 38000.0,
+   "p": 39000.0,
    "b": null,
    "cat": "Cervezas",
    "s": true,
@@ -94,7 +94,7 @@
   {
    "c": 1243,
    "d": "CERVEZA PALERMO CAJON 1 L",
-   "p": 26500.0,
+   "p": 27000.0,
    "b": null,
    "cat": "Cervezas",
    "s": true,
@@ -103,7 +103,7 @@
   {
    "c": 1292,
    "d": "CERVEZA BUDWEISER CAJON 1LT",
-   "p": 35800.0,
+   "p": 36800.0,
    "b": null,
    "cat": "Cervezas",
    "s": true,
@@ -112,7 +112,7 @@
   {
    "c": 1293,
    "d": "CERVEZA IMPERIAL GOLDEN CAJON 1LT",
-   "p": 37000.0,
+   "p": 38000.0,
    "b": null,
    "cat": "Cervezas",
    "s": true,
@@ -131,6 +131,15 @@
    "c": 96,
    "d": "BONDIOLA BIERZO X KG",
    "p": 22382.87,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 99,
+   "d": "PALETA DE CERDO ORFEBRE",
+   "p": 4867.29,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -265,7 +274,7 @@
   {
    "c": 129,
    "d": "MORTADELA BOCHA \"CALCHAQUI\"",
-   "p": 9278.8,
+   "p": 9450.63,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -434,6 +443,15 @@
    "q": false
   },
   {
+   "c": 1034,
+   "d": "CREMOSO LAS VARAS",
+   "p": 7400.0,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1057,
    "d": "PATEGRAS LAS TRES R",
    "p": 10340.0,
@@ -482,6 +500,15 @@
    "c": 1102,
    "d": "QUESO AZUL TREMBLAY",
    "p": 18429.67,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1108,
+   "d": "BARRA TYBO LAS VARAS",
+   "p": 8346.0,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -1005,15 +1032,6 @@
    "d": "TURRON ARCOR MANI X120GR",
    "p": 1500.0,
    "b": 18,
-   "cat": "Golosinas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1378,
-   "d": "TURRON GEORGALOS CON MIEL X80GR",
-   "p": 650.0,
-   "b": 36,
    "cat": "Golosinas",
    "s": true,
    "q": false
@@ -2207,15 +2225,6 @@
    "q": false
   },
   {
-   "c": 75,
-   "d": "JUGO TANG ANANA",
-   "p": 6900.0,
-   "b": null,
-   "cat": "Jugos en sobres",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 78,
    "d": "JUGO TANG PERA",
    "p": 6900.0,
@@ -2324,6 +2333,24 @@
    "q": false
   },
   {
+   "c": 11,
+   "d": "FLAN CREMIGAL X120G",
+   "p": 602.1,
+   "b": 40,
+   "cat": "Cremigal",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 619,
+   "d": "POSTRE CREMIGAL CHOCOLATE",
+   "p": 621.45,
+   "b": 40,
+   "cat": "Cremigal",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 621,
    "d": "POSTRE CREMIGAL VAINILLA",
    "p": 621.45,
@@ -2360,24 +2387,6 @@
    "q": false
   },
   {
-   "c": 807,
-   "d": "MANAOS POMELO BLANCO X2.25 X6",
-   "p": 8350.0,
-   "b": null,
-   "cat": "Manaos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 816,
-   "d": "MANAOS LIMA LIMON 2.25 X6",
-   "p": 8350.0,
-   "b": null,
-   "cat": "Manaos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 854,
    "d": "SODA MANAOS X6",
    "p": 7830.0,
@@ -2399,15 +2408,6 @@
    "c": 893,
    "d": "MANAOS TONICA X2.25 X6",
    "p": 8350.0,
-   "b": null,
-   "cat": "Manaos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 985,
-   "d": "MANAOS LIMA X600 X12",
-   "p": 6200.0,
    "b": null,
    "cat": "Manaos",
    "s": true,
@@ -3899,9 +3899,9 @@
    "q": false
   },
   {
-   "c": 17,
-   "d": "FINLANDIA LIGHT X180G",
-   "p": 2562.27,
+   "c": 19,
+   "d": "CASANCREM ENTERO 290G",
+   "p": 4484.69,
    "b": 12,
    "cat": "Quesos untables",
    "s": true,
@@ -4171,6 +4171,15 @@
   {
    "c": 29,
    "d": "YOGUR BEBIBLE CREMIGAL VAINILLA X 900CC.",
+   "p": 1282.85,
+   "b": null,
+   "cat": "Yogures",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 30,
+   "d": "YOGUR BEBIBLE CREMIGAL FRUTILLA X 900CC.",
    "p": 1282.85,
    "b": null,
    "cat": "Yogures",
@@ -4736,6 +4745,24 @@
    "q": false
   },
   {
+   "c": 1349,
+   "d": "WORMYS KETCHUP BURBUJAS 400GR",
+   "p": 2867.07,
+   "b": 10,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1350,
+   "d": "JAMCITOS BURBUJAS 400GR",
+   "p": 2867.07,
+   "b": 10,
+   "cat": "Snacks",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1351,
    "d": "BOLITAS COLOR BURBUJAS 400GR",
    "p": 3275.89,
@@ -5035,7 +5062,7 @@
   {
    "c": 32,
    "d": "TAPA PASCUALINA DOÑA GRINGA",
-   "p": 1149.98,
+   "p": 1172.76,
    "b": null,
    "cat": "Frescos",
    "s": true,
@@ -5071,7 +5098,7 @@
   {
    "c": 37,
    "d": "TAPAS DE EMPANADAS DOÑA GRINGA X12",
-   "p": 1023.0,
+   "p": 1034.0,
    "b": null,
    "cat": "Frescos",
    "s": true,
@@ -5114,15 +5141,6 @@
    "q": false
   },
   {
-   "c": 637,
-   "d": "TUBO ROTISERO X48 DOÑA GRINGA",
-   "p": 5390.0,
-   "b": null,
-   "cat": "Frescos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 790,
    "d": "RAVIOLES DI LEGNO RICOTA X 1KG",
    "p": 3300.0,
@@ -5152,7 +5170,7 @@
   {
    "c": 1161,
    "d": "TAPAS EMPANADA ROTISERA X12 DOÑA GRINGA",
-   "p": 1419.0,
+   "p": 1441.0,
    "b": null,
    "cat": "Frescos",
    "s": true,
