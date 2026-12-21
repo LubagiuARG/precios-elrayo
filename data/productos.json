@@ -1,5 +1,5 @@
 {
- "fecha": "20/12/2026",
+ "fecha": "21/12/2026",
  "productos": [
   {
    "c": 176,
@@ -74,15 +74,6 @@
    "q": false
   },
   {
-   "c": 1241,
-   "d": "CERVEZA HEINEKEN CAJON 1 L",
-   "p": 49560.0,
-   "b": null,
-   "cat": "Cervezas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1242,
    "d": "CERVEZA IGUANA CAJON 1 L",
    "p": 26500.0,
@@ -131,15 +122,6 @@
    "c": 96,
    "d": "BONDIOLA BIERZO X KG",
    "p": 22382.87,
-   "b": null,
-   "cat": "Fiambres / quesos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 99,
-   "d": "PALETA DE CERDO ORFEBRE",
-   "p": 4867.29,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -427,7 +409,7 @@
   {
    "c": 1010,
    "d": "MUZZARELLA LA LEONA",
-   "p": 7810.0,
+   "p": 8046.67,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -508,7 +490,7 @@
   {
    "c": 1108,
    "d": "BARRA TYBO LAS VARAS",
-   "p": 8346.0,
+   "p": 8684.35,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -527,15 +509,6 @@
    "c": 1148,
    "d": "CREMOSO PILAR DEL NORTE",
    "p": 6355.29,
-   "b": null,
-   "cat": "Fiambres / quesos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1223,
-   "d": "SARDO LAS VARAS",
-   "p": 9460.0,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -1046,15 +1019,6 @@
    "q": false
   },
   {
-   "c": 262,
-   "d": "BAGGIO MULTIFRUTA X 1L",
-   "p": 1650.0,
-   "b": 8,
-   "cat": "Jugos / aguas saborizadas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 265,
    "d": "BAGGIO MANZANA X1L",
    "p": 1622.5,
@@ -1346,24 +1310,6 @@
    "c": 460,
    "d": "FRESA FIZZ DEL VALLE 720CC X6",
    "p": 19000.0,
-   "b": null,
-   "cat": "Sidras",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 652,
-   "d": "SIDRA ORO DULCE X6",
-   "p": 14800.0,
-   "b": null,
-   "cat": "Sidras",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 653,
-   "d": "ANANA FIZZ ORO DULCE X6",
-   "p": 16786.0,
    "b": null,
    "cat": "Sidras",
    "s": true,
@@ -1712,28 +1658,10 @@
    "q": false
   },
   {
-   "c": 869,
-   "d": "FERNANDITO DOBLE X6",
-   "p": 5301.96,
-   "b": null,
-   "cat": "Aperitivos / bebidas con alcohol",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 901,
    "d": "PETACAS CRIADORES WHISKY X12",
    "p": 22440.1,
    "b": null,
-   "cat": "Aperitivos / bebidas con alcohol",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 990,
-   "d": "PLATO VOLADOR BERRIES 750CC",
-   "p": 8100.0,
-   "b": 6,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
    "q": false
@@ -1768,15 +1696,6 @@
   {
    "c": 1298,
    "d": "FEDERICO DE ALVEAR DULCE X6",
-   "p": 20100.18,
-   "b": null,
-   "cat": "Aperitivos / bebidas con alcohol",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1299,
-   "d": "FEDERICO DE ALVEAR ROSADO DULCE X6",
    "p": 20100.18,
    "b": null,
    "cat": "Aperitivos / bebidas con alcohol",
@@ -2558,15 +2477,6 @@
    "q": false
   },
   {
-   "c": 645,
-   "d": "ACEITE GIRASOL FINCA EL LAZO X850ML",
-   "p": 1999.99,
-   "b": 12,
-   "cat": "Aceites",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 648,
    "d": "ACEITE GIRASOL FINCA EL LAZO X 1.5L",
    "p": 3799.99,
@@ -2957,15 +2867,6 @@
    "c": 522,
    "d": "YERBA PLAYADITO X 500GR",
    "p": 2150.05,
-   "b": 10,
-   "cat": "Infusiones",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 533,
-   "d": "YERBA AMANDA X 500 GR.",
-   "p": 1579.99,
    "b": 10,
    "cat": "Infusiones",
    "s": true,
@@ -4160,15 +4061,6 @@
    "q": false
   },
   {
-   "c": 21,
-   "d": "YOG LS FIRME X120G X2 FRUTILLA",
-   "p": 2196.45,
-   "b": null,
-   "cat": "Yogures",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 29,
    "d": "YOGUR BEBIBLE CREMIGAL VAINILLA X 900CC.",
    "p": 1282.85,
@@ -4396,15 +4288,6 @@
   {
    "c": 164,
    "d": "MANI CERVECERO QUESO X900GRS MANITOON",
-   "p": 5188.7,
-   "b": null,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 166,
-   "d": "MANI CERVECERO PIZZA X900GRS MANITOON",
    "p": 5188.7,
    "b": null,
    "cat": "Snacks",
@@ -4640,15 +4523,6 @@
    "c": 1337,
    "d": "PAPAS AMERICANA BURBUJAS 500GR",
    "p": 7484.92,
-   "b": 8,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1338,
-   "d": "PAPAS JAMON SERR BURBUJAS 350GR",
-   "p": 6794.35,
    "b": 8,
    "cat": "Snacks",
    "s": true,
@@ -5154,15 +5028,6 @@
    "d": "RAVIOLES DILEGNO ESPINACAS 1KG",
    "p": 3300.0,
    "b": null,
-   "cat": "Frescos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1136,
-   "d": "SALCHICHAS WELTY X6",
-   "p": 935.81,
-   "b": 24,
    "cat": "Frescos",
    "s": true,
    "q": false
