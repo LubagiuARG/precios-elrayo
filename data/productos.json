@@ -1,15 +1,6 @@
 {
- "fecha": "21/12/2026",
+ "fecha": "22/12/2026",
  "productos": [
-  {
-   "c": 176,
-   "d": "ARROZ ALA LARGO FINO X1KG",
-   "p": 1441.0,
-   "b": 10,
-   "cat": "Arroz",
-   "s": true,
-   "q": false
-  },
   {
    "c": 177,
    "d": "ARROZ ALA LARGO FINO X500GRS",
@@ -301,7 +292,7 @@
   {
    "c": 492,
    "d": "JAMON 4 CONDES",
-   "p": 7262.64,
+   "p": 7625.77,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -319,7 +310,7 @@
   {
    "c": 510,
    "d": "PALETA DE CERDO 4 CONDES",
-   "p": 7039.46,
+   "p": 7391.42,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -535,7 +526,7 @@
   {
    "c": 1283,
    "d": "MORTADELA BOCHA RED 4 CONDE",
-   "p": 5577.91,
+   "p": 5856.8,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -1019,6 +1010,15 @@
    "q": false
   },
   {
+   "c": 262,
+   "d": "BAGGIO MULTIFRUTA X 1L",
+   "p": 1650.0,
+   "b": 8,
+   "cat": "Jugos / aguas saborizadas",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 265,
    "d": "BAGGIO MANZANA X1L",
    "p": 1622.5,
@@ -1030,7 +1030,16 @@
   {
    "c": 268,
    "d": "AGUA VILLA MANAOS X2L PACK X 6",
-   "p": 3811.5,
+   "p": 3852.0,
+   "b": null,
+   "cat": "Jugos / aguas saborizadas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 276,
+   "d": "PLACER 1.5 MANZANA",
+   "p": 5850.0,
    "b": null,
    "cat": "Jugos / aguas saborizadas",
    "s": true,
@@ -1075,7 +1084,7 @@
   {
    "c": 673,
    "d": "AGUA VILLA MANAOS X600ML X12",
-   "p": 4537.5,
+   "p": 4620.0,
    "b": null,
    "cat": "Jugos / aguas saborizadas",
    "s": true,
@@ -1084,7 +1093,7 @@
   {
    "c": 715,
    "d": "PLACER X500 ANANA X12",
-   "p": 5526.15,
+   "p": 6490.0,
    "b": null,
    "cat": "Jugos / aguas saborizadas",
    "s": true,
@@ -1366,15 +1375,6 @@
    "p": 19500.0,
    "b": null,
    "cat": "Sidras",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 50,
-   "d": "LEVADURA CALSA CUBITOS CAJA X 20",
-   "p": 10707.69,
-   "b": null,
-   "cat": "Varios",
    "s": true,
    "q": false
   },
@@ -1676,15 +1676,6 @@
    "q": false
   },
   {
-   "c": 992,
-   "d": "PLATO VOLADOR UVA 750CC",
-   "p": 8100.0,
-   "b": 3,
-   "cat": "Aperitivos / bebidas con alcohol",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1277,
    "d": "FRIZZE MANZANA POP 1LT",
    "p": 2112.0,
@@ -1814,15 +1805,6 @@
    "c": 132,
    "d": "DULCE DE LECHE LS CLASICO X250G",
    "p": 2282.03,
-   "b": null,
-   "cat": "Mastellone",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 161,
-   "d": "QUESO RALLADO REGGIANITO LS X35G X10U",
-   "p": 12849.99,
    "b": null,
    "cat": "Mastellone",
    "s": true,
@@ -2306,6 +2288,24 @@
    "q": false
   },
   {
+   "c": 807,
+   "d": "MANAOS POMELO BLANCO X2.25 X6",
+   "p": 8350.0,
+   "b": null,
+   "cat": "Manaos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 816,
+   "d": "MANAOS LIMA LIMON 2.25 X6",
+   "p": 8350.0,
+   "b": null,
+   "cat": "Manaos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 854,
    "d": "SODA MANAOS X6",
    "p": 7830.0,
@@ -2471,6 +2471,15 @@
    "c": 199,
    "d": "ACEITE DE GIRASOL CAÑUELAS X 1.5L",
    "p": 5345.01,
+   "b": 12,
+   "cat": "Aceites",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 645,
+   "d": "ACEITE GIRASOL FINCA EL LAZO X850ML",
+   "p": 1999.99,
    "b": 12,
    "cat": "Aceites",
    "s": true,
@@ -4061,6 +4070,15 @@
    "q": false
   },
   {
+   "c": 21,
+   "d": "YOG LS FIRME X120G X2 FRUTILLA",
+   "p": 2196.45,
+   "b": null,
+   "cat": "Yogures",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 29,
    "d": "YOGUR BEBIBLE CREMIGAL VAINILLA X 900CC.",
    "p": 1282.85,
@@ -4136,24 +4154,6 @@
    "c": 502,
    "d": "YOG LS CON ROCKLETS",
    "p": 2287.62,
-   "b": 20,
-   "cat": "Yogures",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 642,
-   "d": "YOG LS BEBIBLE X900 VAINILLA",
-   "p": 2436.0,
-   "b": 20,
-   "cat": "Yogures",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 643,
-   "d": "YOG LS BEBIBLE X900 FRUTILLA",
-   "p": 2436.0,
    "b": 20,
    "cat": "Yogures",
    "s": true,
@@ -4745,15 +4745,6 @@
    "q": false
   },
   {
-   "c": 40,
-   "d": "CREMA LS BATIR X330ML",
-   "p": 3633.52,
-   "b": 12,
-   "cat": "Cremas / mantecas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 41,
    "d": "CREMA LS BATIR 200ML",
    "p": 2371.61,
@@ -4855,7 +4846,7 @@
   {
    "c": 214,
    "d": "PURE DE TOMATE LA HUERTA X530G",
-   "p": 798.34,
+   "p": 775.5,
    "b": 12,
    "cat": "Conservas",
    "s": true,
@@ -5028,6 +5019,15 @@
    "d": "RAVIOLES DILEGNO ESPINACAS 1KG",
    "p": 3300.0,
    "b": null,
+   "cat": "Frescos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1136,
+   "d": "SALCHICHAS WELTY X6",
+   "p": 935.81,
+   "b": 24,
    "cat": "Frescos",
    "s": true,
    "q": false
