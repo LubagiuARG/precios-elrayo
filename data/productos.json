@@ -1,15 +1,6 @@
 {
- "fecha": "24/12/2026",
+ "fecha": "26/12/2026",
  "productos": [
-  {
-   "c": 176,
-   "d": "ARROZ ALA LARGO FINO X1KG",
-   "p": 1441.0,
-   "b": 10,
-   "cat": "Arroz",
-   "s": true,
-   "q": false
-  },
   {
    "c": 177,
    "d": "ARROZ ALA LARGO FINO X500GRS",
@@ -1307,15 +1298,6 @@
    "q": false
   },
   {
-   "c": 1294,
-   "d": "SIDRA DEL VALLE X720CC X6",
-   "p": 14975.46,
-   "b": null,
-   "cat": "Sidras",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1295,
    "d": "FIESTITA SIN ALCOHOL MANZANA X6",
    "p": 18285.0,
@@ -2504,15 +2486,6 @@
    "q": false
   },
   {
-   "c": 889,
-   "d": "PAN LACTAL SALVADO NEVARES",
-   "p": 1460.0,
-   "b": null,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1266,
    "d": "PAN RALLADO BRAGADO X400GR",
    "p": 770.5,
@@ -2549,15 +2522,6 @@
    "q": false
   },
   {
-   "c": 1305,
-   "d": "PAN LACTAL FAMILIAR SALVADO EL REMANZO",
-   "p": 1280.0,
-   "b": 10,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1306,
    "d": "PAN SEMILLADO CHICO EL REMANZO",
    "p": 1280.0,
@@ -2567,26 +2531,8 @@
    "q": false
   },
   {
-   "c": 1307,
-   "d": "PAN LACTAL BLANCO CHICO EL REMANZO",
-   "p": 1090.0,
-   "b": 15,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1308,
    "d": "PAN LACTAL SALVADO CHICO EL REMANZO",
-   "p": 1090.0,
-   "b": 15,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1309,
-   "d": "PAN DE CAMPO CHICO EL REMANZO",
    "p": 1090.0,
    "b": 15,
    "cat": "Panificados",
@@ -2616,33 +2562,6 @@
    "d": "PAN MASA MADRE PREMIUM EL REMANZO",
    "p": 1690.0,
    "b": 10,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1313,
-   "d": "PAN BRIOCHE PREMIUN EL REMANZO",
-   "p": 1690.0,
-   "b": 10,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1314,
-   "d": "PAN SALVADO SEMILLAS PREMIUM EL REMANZO",
-   "p": 1690.0,
-   "b": 10,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1316,
-   "d": "PAN HAMBURGUESA GRANDE EL REMANZO",
-   "p": 990.0,
-   "b": 15,
    "cat": "Panificados",
    "s": true,
    "q": false
@@ -2687,24 +2606,6 @@
    "c": 1371,
    "d": "PAN DULCE ARCOR FRUTA X400GR",
    "p": 5500.0,
-   "b": 12,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1372,
-   "d": "PAN DULCE BIMBO FRUTA 400GR",
-   "p": 3750.0,
-   "b": 12,
-   "cat": "Panificados",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1373,
-   "d": "PAN DULCE GEORGALOS CHIPS X400GR",
-   "p": 4850.0,
    "b": 12,
    "cat": "Panificados",
    "s": true,
@@ -3749,6 +3650,15 @@
    "c": 594,
    "d": "FINLANDIA LIGHT X290G",
    "p": 3871.62,
+   "b": 12,
+   "cat": "Quesos untables",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1077,
+   "d": "QUESO CREMA NEVARES X290G",
+   "p": 1600.0,
    "b": 12,
    "cat": "Quesos untables",
    "s": true,
@@ -5062,6 +4972,15 @@
   {
    "c": 327,
    "d": "SOL PAMPEANO AVE MARIA X500G",
+   "p": 750.0,
+   "b": 15,
+   "cat": "Fideos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 328,
+   "d": "SOL PAMPEANO MOSTACHOL LISO X500G",
    "p": 750.0,
    "b": 15,
    "cat": "Fideos",
