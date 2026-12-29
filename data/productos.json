@@ -1,5 +1,5 @@
 {
- "fecha": "26/12/2026",
+ "fecha": null,
  "productos": [
   {
    "c": 177,
@@ -128,6 +128,15 @@
    "q": false
   },
   {
+   "c": 106,
+   "d": "CHEDDAR FINLANDIA LS X KG",
+   "p": 13017.36,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 107,
    "d": "FIAMBRIN LS X KG",
    "p": 13363.13,
@@ -148,7 +157,7 @@
   {
    "c": 111,
    "d": "QUESO DE CERDO BIERZO",
-   "p": 5102.64,
+   "p": 5102.66,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -551,15 +560,6 @@
    "q": false
   },
   {
-   "c": 194,
-   "d": "BIZCOCHOS DON SATUR X200GRS",
-   "p": 1001.0,
-   "b": 30,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 195,
    "d": "AGRIDULCES DON SATUR X200GR",
    "p": 1001.0,
@@ -758,15 +758,6 @@
    "q": false
   },
   {
-   "c": 956,
-   "d": "MARINERAS X200G G&M LIGHT",
-   "p": 578.0,
-   "b": 14,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1026,
    "d": "GALLE ARGENTITAS SADWICH X410G",
    "p": 1483.21,
@@ -785,51 +776,6 @@
    "q": false
   },
   {
-   "c": 1029,
-   "d": "GALLE DALE MARIA VAINILLA X145G",
-   "p": 679.03,
-   "b": 30,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1030,
-   "d": "GALLE DALE MARIA X3",
-   "p": 1979.11,
-   "b": 10,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1039,
-   "d": "BIZCOCHOS 9 DE ORO CLASICO X200G",
-   "p": 996.3,
-   "b": 24,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1040,
-   "d": "BIZCOCHOS 9 DE ORO AGRIDULCE X200G",
-   "p": 996.3,
-   "b": 20,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1041,
-   "d": "BIZCOCHOS 9 DE ORO AZUCARADOS X210G",
-   "p": 996.3,
-   "b": 28,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1134,
    "d": "GALL TOCOÑATO PEPAS X400GR",
    "p": 1060.0,
@@ -843,24 +789,6 @@
    "d": "GALL TOCOÑATO PEPAS X200GR",
    "p": 600.14,
    "b": 24,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1159,
-   "d": "GALLE MAROLIO MINI CRACKER SALVADO 300G",
-   "p": 623.29,
-   "b": 32,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1160,
-   "d": "GALLE MAROLIO MINI CRACKER 300G",
-   "p": 623.29,
-   "b": 32,
    "cat": "Galletitas",
    "s": true,
    "q": false
@@ -920,24 +848,6 @@
    "q": false
   },
   {
-   "c": 1170,
-   "d": "TURRON NEVARES PASTA MANI",
-   "p": 413.23,
-   "b": 22,
-   "cat": "Golosinas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1171,
-   "d": "TURRON NEVARES MOUSSE",
-   "p": 601.61,
-   "b": 22,
-   "cat": "Golosinas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1263,
    "d": "JUGUITOS SURTIDOS NIKITOS X20",
    "p": 6500.0,
@@ -952,33 +862,6 @@
    "p": 1500.0,
    "b": 18,
    "cat": "Golosinas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1379,
-   "d": "TURRON GEORGALOS MANI CROCANTE X80GR",
-   "p": 770.0,
-   "b": 36,
-   "cat": "Golosinas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 262,
-   "d": "BAGGIO MULTIFRUTA X 1L",
-   "p": 1650.0,
-   "b": 8,
-   "cat": "Jugos / aguas saborizadas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 265,
-   "d": "BAGGIO MANZANA X1L",
-   "p": 1622.5,
-   "b": 8,
-   "cat": "Jugos / aguas saborizadas",
    "s": true,
    "q": false
   },
@@ -1559,10 +1442,28 @@
    "q": false
   },
   {
+   "c": 147,
+   "d": "FERNET BRANCA 1L",
+   "p": 22440.0,
+   "b": 6,
+   "cat": "Aperitivos / bebidas con alcohol",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 242,
    "d": "CHANDON DELICE ROSÈ X750ML",
    "p": 11550.0,
    "b": 6,
+   "cat": "Aperitivos / bebidas con alcohol",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 258,
+   "d": "FERNET BRANCA 750ML",
+   "p": 16600.0,
+   "b": 12,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
    "q": false
@@ -1581,6 +1482,15 @@
    "d": "FRIZZE MAN-GO PARTY 1LT",
    "p": 2200.0,
    "b": 6,
+   "cat": "Aperitivos / bebidas con alcohol",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 494,
+   "d": "FERNET BRANCA 450ML",
+   "p": 11440.0,
+   "b": null,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
    "q": false
@@ -2081,15 +1991,6 @@
    "q": false
   },
   {
-   "c": 1235,
-   "d": "ALFAJOR RASTA MINI X6 BLANCO",
-   "p": 3641.56,
-   "b": 6,
-   "cat": "Alfajores",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1324,
    "d": "ALFAJOR RASTA COSQUIN ROCK",
    "p": 1038.12,
@@ -2111,15 +2012,6 @@
    "c": 81,
    "d": "JUGO TANG MANZANA",
    "p": 6900.0,
-   "b": null,
-   "cat": "Jugos en sobres",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 82,
-   "d": "JUGO RINDE 2 DURAZNO X10 SOBRES",
-   "p": 4940.1,
    "b": null,
    "cat": "Jugos en sobres",
    "s": true,
@@ -2209,6 +2101,15 @@
   {
    "c": 806,
    "d": "MANAOS NARANJA X2.25 X6",
+   "p": 8350.0,
+   "b": null,
+   "cat": "Manaos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 807,
+   "d": "MANAOS POMELO BLANCO X2.25 X6",
    "p": 8350.0,
    "b": null,
    "cat": "Manaos",
@@ -2453,15 +2354,6 @@
    "c": 965,
    "d": "AZUCAR LA CAMPECHANA X1KG",
    "p": 956.36,
-   "b": 10,
-   "cat": "Azúcar / endulzantes",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1081,
-   "d": "AZUCAR SAN JOAQUIN 1K",
-   "p": 995.99,
    "b": 10,
    "cat": "Azúcar / endulzantes",
    "s": true,
@@ -3620,15 +3512,6 @@
    "q": false
   },
   {
-   "c": 16,
-   "d": "FINLANDIA CLASICO X180G",
-   "p": 2562.82,
-   "b": 12,
-   "cat": "Quesos untables",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 19,
    "d": "CASANCREM ENTERO 290G",
    "p": 4484.69,
@@ -3650,15 +3533,6 @@
    "c": 594,
    "d": "FINLANDIA LIGHT X290G",
    "p": 3871.62,
-   "b": 12,
-   "cat": "Quesos untables",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1077,
-   "d": "QUESO CREMA NEVARES X290G",
-   "p": 1600.0,
    "b": 12,
    "cat": "Quesos untables",
    "s": true,
@@ -4106,15 +3980,6 @@
    "q": false
   },
   {
-   "c": 164,
-   "d": "MANI CERVECERO QUESO X900GRS MANITOON",
-   "p": 5188.7,
-   "b": null,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 272,
    "d": "KRACHITOS CHIZITO X240",
    "p": 3654.05,
@@ -4126,15 +3991,6 @@
   {
    "c": 479,
    "d": "KRACHITOS PAPAS CA X420GR",
-   "p": 7532.0,
-   "b": 7,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 480,
-   "d": "KRACHITOS PAPAS CT X420G",
    "p": 7532.0,
    "b": 7,
    "cat": "Snacks",
@@ -4331,15 +4187,6 @@
    "q": false
   },
   {
-   "c": 1339,
-   "d": "PALITOS DE MAIZ BURBUJAS X1KG",
-   "p": 4915.56,
-   "b": 5,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1340,
    "d": "PALITOS SALADOS BURBUJAS 20GR X20U",
    "p": 2270.91,
@@ -4475,15 +4322,6 @@
    "q": false
   },
   {
-   "c": 1355,
-   "d": "PAPAS ESPAÑOLAS BURBUJAS 1KG",
-   "p": 13339.77,
-   "b": 5,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1356,
    "d": "PAPAS AMERICANAS BURBUJAS 1KG",
    "p": 13339.77,
@@ -4569,15 +4407,6 @@
    "d": "MANTECA SYS X200GRS",
    "p": 1870.0,
    "b": 30,
-   "cat": "Cremas / mantecas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 47,
-   "d": "MANTECA SYS X100 GRS",
-   "p": 935.0,
-   "b": 60,
    "cat": "Cremas / mantecas",
    "s": true,
    "q": false
@@ -4927,15 +4756,6 @@
   {
    "c": 312,
    "d": "MONTE LIRIO AL HUEVO N4 NIDO",
-   "p": 1926.4,
-   "b": 10,
-   "cat": "Fideos",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 313,
-   "d": "MONTE LIRIO AL HUEVO N3 NIDO",
    "p": 1926.4,
    "b": 10,
    "cat": "Fideos",
