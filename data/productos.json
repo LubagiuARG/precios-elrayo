@@ -38,15 +38,6 @@
    "q": false
   },
   {
-   "c": 1162,
-   "d": "CERVEZA BRAHMA CAJON BOTELLA 1 L",
-   "p": 35000.0,
-   "b": null,
-   "cat": "Cervezas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1239,
    "d": "CERVEZA LATA MOEMA 473ML X12",
    "p": 13494.0,
@@ -74,15 +65,6 @@
    "q": false
   },
   {
-   "c": 1292,
-   "d": "CERVEZA BUDWEISER CAJON 1LT",
-   "p": 36800.0,
-   "b": null,
-   "cat": "Cervezas",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1293,
    "d": "CERVEZA IMPERIAL GOLDEN CAJON 1LT",
    "p": 38000.0,
@@ -104,6 +86,15 @@
    "c": 96,
    "d": "BONDIOLA BIERZO X KG",
    "p": 22382.87,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 99,
+   "d": "PALETA DE CERDO ORFEBRE",
+   "p": 5150.88,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -220,7 +211,7 @@
   {
    "c": 126,
    "d": "QUESO REGGIANITO NEGRO MELINCUE",
-   "p": 16830.0,
+   "p": 16744.0,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -237,8 +228,8 @@
   },
   {
    "c": 129,
-   "d": "MORTADELA BOCHA \"CALCHAQUI\"",
-   "p": 9450.63,
+   "d": "MORTADELA BOCHA CALCHAQUI",
+   "p": 9645.23,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -246,8 +237,8 @@
   },
   {
    "c": 160,
-   "d": "QUESO RALLADO \"LA QUESERA\" X 20 SOBRES DE 40GRS",
-   "p": 12342.0,
+   "d": "QUESO RALLADO LA QUESERA 40GRS X20U",
+   "p": 12430.0,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -282,8 +273,8 @@
   },
   {
    "c": 492,
-   "d": "JAMON 4 CONDES",
-   "p": 7625.77,
+   "d": "JAMON 4 CONDES MEDIA CAÑA",
+   "p": 8277.6,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -292,7 +283,7 @@
   {
    "c": 510,
    "d": "PALETA DE CERDO 4 CONDES",
-   "p": 7391.42,
+   "p": 7353.77,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -426,8 +417,8 @@
   },
   {
    "c": 1090,
-   "d": "BARRA DAMBO TREMBLAY",
-   "p": 9873.85,
+   "d": "BARRA DANBO TREMBLAY",
+   "p": 10022.78,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -445,7 +436,7 @@
   {
    "c": 1101,
    "d": "CUARTIROLO TREMBLAY",
-   "p": 7982.19,
+   "p": 8341.39,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -508,7 +499,7 @@
   {
    "c": 1283,
    "d": "MORTADELA BOCHA RED 4 CONDE",
-   "p": 5856.8,
+   "p": 6181.29,
    "b": null,
    "cat": "Fiambres / quesos",
    "s": true,
@@ -560,6 +551,24 @@
    "q": false
   },
   {
+   "c": 1385,
+   "d": "MUZZA DOÑA AURORA 250G",
+   "p": null,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": false,
+   "q": false
+  },
+  {
+   "c": 1386,
+   "d": "MUZZA CARREFOUR 250G",
+   "p": null,
+   "b": null,
+   "cat": "Fiambres / quesos",
+   "s": false,
+   "q": false
+  },
+  {
    "c": 195,
    "d": "AGRIDULCES DON SATUR X200GR",
    "p": 1001.0,
@@ -580,16 +589,7 @@
   {
    "c": 291,
    "d": "PEPAS TRIO X500GRS",
-   "p": 1692.8,
-   "b": 10,
-   "cat": "Galletitas",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 294,
-   "d": "PEPAS TRICHOC TRIO X500GRS",
-   "p": 1826.81,
+   "p": 1696.69,
    "b": 10,
    "cat": "Galletitas",
    "s": true,
@@ -1127,6 +1127,15 @@
    "q": false
   },
   {
+   "c": 1388,
+   "d": "INSECTICIDA RAID 360CC",
+   "p": 6121.84,
+   "b": 12,
+   "cat": "Limpieza",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 635,
    "d": "FAMILY COCINA ROSS 3X150",
    "p": 1245.6,
@@ -1424,15 +1433,6 @@
    "q": false
   },
   {
-   "c": 10,
-   "d": "GIN GORDONS LONDON PINK 700CC",
-   "p": 13600.0,
-   "b": null,
-   "cat": "Aperitivos / bebidas con alcohol",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 142,
    "d": "FEDERICO DE ALVEAR EXTRA DULCE X6",
    "p": 22300.0,
@@ -1444,7 +1444,7 @@
   {
    "c": 147,
    "d": "FERNET BRANCA 1L",
-   "p": 22440.0,
+   "p": 22740.0,
    "b": 6,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
@@ -1462,7 +1462,7 @@
   {
    "c": 258,
    "d": "FERNET BRANCA 750ML",
-   "p": 16600.0,
+   "p": 16900.0,
    "b": 12,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
@@ -1489,8 +1489,8 @@
   {
    "c": 494,
    "d": "FERNET BRANCA 450ML",
-   "p": 11440.0,
-   "b": null,
+   "p": 11740.0,
+   "b": 12,
    "cat": "Aperitivos / bebidas con alcohol",
    "s": true,
    "q": false
@@ -1892,6 +1892,24 @@
    "q": false
   },
   {
+   "c": 1390,
+   "d": "BIDON DE AGUA LA FUSA X10LT",
+   "p": 2415.0,
+   "b": null,
+   "cat": "Aguas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1391,
+   "d": "BIDON DE AGUA LA FUSA X5LT",
+   "p": 1667.5,
+   "b": null,
+   "cat": "Aguas",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 196,
    "d": "ALFAJ GUAYMALLEN TRIPLE NGRO X24U",
    "p": 9500.0,
@@ -2000,6 +2018,15 @@
    "q": false
   },
   {
+   "c": 75,
+   "d": "JUGO TANG ANANA",
+   "p": 6900.0,
+   "b": null,
+   "cat": "Jugos en sobres",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 79,
    "d": "JUGO TANG NARANJA-BANANA",
    "p": 6900.0,
@@ -2018,24 +2045,6 @@
    "q": false
   },
   {
-   "c": 86,
-   "d": "JUGO RINDE 2 ANANA X10 SOBRES",
-   "p": 4940.1,
-   "b": null,
-   "cat": "Jugos en sobres",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 87,
-   "d": "JUGO RINDE 2 MANZANA X10 SOBRES",
-   "p": 4940.1,
-   "b": null,
-   "cat": "Jugos en sobres",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 88,
    "d": "JUGO RINDE 2 NAR-DUR X10 SOBRES",
    "p": 4940.1,
@@ -2045,9 +2054,63 @@
    "q": false
   },
   {
+   "c": 832,
+   "d": "JUGO TANG NARANJA",
+   "p": 6900.0,
+   "b": null,
+   "cat": "Jugos en sobres",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 838,
+   "d": "JUGO TANG NARANJA DULCE",
+   "p": 6900.0,
+   "b": null,
+   "cat": "Jugos en sobres",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 842,
+   "d": "JUGO TANG FRUTILLA",
+   "p": 6900.0,
+   "b": null,
+   "cat": "Jugos en sobres",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1279,
+   "d": "JUGO TANG POMELO ROSADO",
+   "p": 6900.0,
+   "b": null,
+   "cat": "Jugos en sobres",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1392,
+   "d": "JUGO TANG MANDARINA",
+   "p": 6900.0,
+   "b": null,
+   "cat": "Jugos en sobres",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1393,
+   "d": "JUGO TANG EXTRATERRESTRE",
+   "p": 6900.0,
+   "b": null,
+   "cat": "Jugos en sobres",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 11,
    "d": "FLAN CREMIGAL X120G",
-   "p": 602.1,
+   "p": 607.56,
    "b": 40,
    "cat": "Cremigal",
    "s": true,
@@ -2176,15 +2239,6 @@
    "p": 1200.0,
    "b": 12,
    "cat": "Repelentes",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 184,
-   "d": "HARINA BURZACO 000 X1KG",
-   "p": 710.0,
-   "b": 10,
-   "cat": "Harinas",
    "s": true,
    "q": false
   },
@@ -2414,18 +2468,18 @@
    "q": false
   },
   {
-   "c": 1306,
-   "d": "PAN SEMILLADO CHICO EL REMANZO",
+   "c": 1305,
+   "d": "PAN LACTAL FAMILIAR SALVADO EL REMANZO",
    "p": 1280.0,
-   "b": 15,
+   "b": 10,
    "cat": "Panificados",
    "s": true,
    "q": false
   },
   {
-   "c": 1308,
-   "d": "PAN LACTAL SALVADO CHICO EL REMANZO",
-   "p": 1090.0,
+   "c": 1306,
+   "d": "PAN SEMILLADO CHICO EL REMANZO",
+   "p": 1280.0,
    "b": 15,
    "cat": "Panificados",
    "s": true,
@@ -2524,15 +2578,6 @@
   {
    "c": 53,
    "d": "CAFE EN SAQUITOS LA VIRGINIA X20",
-   "p": 3799.99,
-   "b": null,
-   "cat": "Infusiones",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 55,
-   "d": "CAFE EN SAQUITOS MORENITA X20",
    "p": 3799.99,
    "b": null,
    "cat": "Infusiones",
@@ -2972,15 +3017,6 @@
    "q": false
   },
   {
-   "c": 1176,
-   "d": "SAL PARRILLERA CELUSAL 1KG",
-   "p": 2278.8,
-   "b": 12,
-   "cat": "Condimentos / saborizantes",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1183,
    "d": "ADOBO P/ PIZZA 25G AROMAS & SABORES",
    "p": 322.69,
@@ -3404,15 +3440,6 @@
    "q": false
   },
   {
-   "c": 394,
-   "d": "MAYONESA NATURA X 250G",
-   "p": 1564.43,
-   "b": 12,
-   "cat": "Aderezos / condimentos",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 395,
    "d": "MAYONESA HELLMANNS X250G",
    "p": 1286.01,
@@ -3477,7 +3504,7 @@
   },
   {
    "c": 1173,
-   "d": "SAVORA X60GR CAJA X30",
+   "d": "SAVORA X60GR CAJA X30UNID",
    "p": 21463.41,
    "b": null,
    "cat": "Aderezos / condimentos",
@@ -3503,9 +3530,27 @@
    "q": false
   },
   {
+   "c": 1387,
+   "d": "KETCHUP HELLMANNS 60GR X30UNI",
+   "p": 24750.0,
+   "b": null,
+   "cat": "Aderezos / condimentos",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 15,
    "d": "QUESO UNTABLE LS CLASICO 290G",
    "p": 3414.62,
+   "b": 12,
+   "cat": "Quesos untables",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 16,
+   "d": "FINLANDIA CLASICO X180G",
+   "p": 2562.82,
    "b": 12,
    "cat": "Quesos untables",
    "s": true,
@@ -3557,6 +3602,15 @@
    "q": false
   },
   {
+   "c": 1098,
+   "d": "UNTABLE TREMBLAY CLAS X180G",
+   "p": 1802.79,
+   "b": 12,
+   "cat": "Quesos untables",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1099,
    "d": "UNTABLE TREMBLAY POR SALUT X180G",
    "p": 1802.79,
@@ -3566,8 +3620,26 @@
    "q": false
   },
   {
+   "c": 1100,
+   "d": "UNTABLE TREMBLAY JAMON X180G",
+   "p": 1802.79,
+   "b": 12,
+   "cat": "Quesos untables",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1145,
    "d": "UNTABLE TREMBLAY SALAME X180G",
+   "p": 1802.79,
+   "b": 12,
+   "cat": "Quesos untables",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1147,
+   "d": "UNTABLE TREMBLAY CHEDDAR X180G",
    "p": 1802.79,
    "b": 12,
    "cat": "Quesos untables",
@@ -3820,7 +3892,7 @@
   {
    "c": 473,
    "d": "YOGURT C/CEREAL VAINILLA CREMIGAL",
-   "p": 1018.92,
+   "p": 1025.42,
    "b": 20,
    "cat": "Yogures",
    "s": true,
@@ -3829,7 +3901,7 @@
   {
    "c": 474,
    "d": "YOGURT C/CEREAL FRUTILLA CREMIGAL",
-   "p": 1018.92,
+   "p": 1026.08,
    "b": 20,
    "cat": "Yogures",
    "s": true,
@@ -4007,15 +4079,6 @@
    "q": false
   },
   {
-   "c": 614,
-   "d": "KRACHITOS PALITOS SALADOS 500G",
-   "p": 5964.5,
-   "b": 10,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 616,
    "d": "KRACHITOS CHIZITOS 60GR.",
    "p": 1050.72,
@@ -4187,24 +4250,6 @@
    "q": false
   },
   {
-   "c": 1340,
-   "d": "PALITOS SALADOS BURBUJAS 20GR X20U",
-   "p": 2270.91,
-   "b": 10,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
-   "c": 1341,
-   "d": "PALITOS SALADOS BURBUJAS 800GR",
-   "p": 5791.26,
-   "b": 8,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1342,
    "d": "PALITOS SALADOS BURBUJAS 150GR",
    "p": 989.74,
@@ -4349,15 +4394,6 @@
    "q": false
   },
   {
-   "c": 1359,
-   "d": "ARITOS FRUTALES BURBUJAS 2KG",
-   "p": 10386.8,
-   "b": null,
-   "cat": "Snacks",
-   "s": true,
-   "q": false
-  },
-  {
    "c": 1360,
    "d": "ALMOHADITA CHOCO BURBUJAS 2KG",
    "p": 13256.05,
@@ -4412,6 +4448,15 @@
    "q": false
   },
   {
+   "c": 47,
+   "d": "MANTECA SYS X100 GRS",
+   "p": 935.0,
+   "b": 60,
+   "cat": "Cremas / mantecas",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 48,
    "d": "MANTECA SERENISIMA X 200GRS",
    "p": 3354.4,
@@ -4439,10 +4484,28 @@
    "q": false
   },
   {
+   "c": 1091,
+   "d": "MANTECA TREMBLAY X100G",
+   "p": 1436.4,
+   "b": 20,
+   "cat": "Cremas / mantecas",
+   "s": true,
+   "q": false
+  },
+  {
    "c": 1092,
    "d": "CREMA TREMBLAY X200CC",
    "p": 1659.59,
    "b": 12,
+   "cat": "Cremas / mantecas",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 1228,
+   "d": "CREMA DE LECHE CREMIGAL 190G",
+   "p": 1846.6,
+   "b": 20,
    "cat": "Cremas / mantecas",
    "s": true,
    "q": false
@@ -4640,6 +4703,15 @@
    "c": 499,
    "d": "ÑOQUIS DE PAPA DILEGNO X 800GR",
    "p": 3210.0,
+   "b": null,
+   "cat": "Frescos",
+   "s": true,
+   "q": false
+  },
+  {
+   "c": 637,
+   "d": "TUBO ROTISERO X48 DOÑA GRINGA",
+   "p": 5489.0,
    "b": null,
    "cat": "Frescos",
    "s": true,
